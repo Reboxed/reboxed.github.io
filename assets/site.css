@@ -379,7 +379,8 @@ h2.split.in .w>span{transform:none;filter:none;opacity:1}
 .wiki-nav a:hover{color:var(--text);background:rgba(255,255,255,.04)}
 .wiki-nav a.on{color:var(--text);background:color-mix(in srgb,var(--accent) 18%,transparent)}
 .wiki-nav .wiki-home{font-weight:600;color:var(--text)}
-.wiki-doc{margin-top:0;max-width:none}
+.wiki-doc{margin:0;max-width:none;min-width:0}
+.wiki>*{min-width:0}
 .wiki-doc h2:first-child{margin-top:0}
 .wiki-doc code{font:13px var(--mono);background:rgba(255,255,255,.06);padding:1px 6px;border-radius:5px;color:var(--text)}
 .wiki-doc table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:14.5px}
@@ -392,4 +393,30 @@ h2.split.in .w>span{transform:none;filter:none;opacity:1}
 .wiki-cards a:hover{border-color:color-mix(in srgb,var(--accent) 60%,transparent);background:rgba(255,255,255,.04)}
 .wiki-cards b{font:600 16px var(--display)}
 .wiki-cards span{font-size:13.5px;color:var(--muted);line-height:1.5}
-@media (max-width:860px){.wiki{grid-template-columns:1fr;gap:14px}.wiki-nav{position:static;max-height:none}.wiki-nav h4,.wiki-nav a:not(.wiki-home){display:none}.wiki-nav .wiki-home{padding-left:0}.wiki-nav .wiki-home::before{content:"← "}.wiki-doc table{display:block;overflow-x:auto}.wiki-doc th,.wiki-doc td{min-width:150px}}
+@media (max-width:860px){.wiki{grid-template-columns:minmax(0,1fr);gap:14px}.wiki-nav{position:static;max-height:none}.wiki-nav h4,.wiki-nav a:not(.wiki-home){display:none}.wiki-nav .wiki-home{padding-left:0}.wiki-nav .wiki-home::before{content:"← "}.wiki-doc table{display:block;overflow-x:auto}.wiki-doc th,.wiki-doc td{min-width:150px}}
+
+/* ---- diagram: Reboxed and Rekordbox ---- */
+.rbx-diagram{margin:26px 0 30px;padding:22px 18px 8px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.02)}
+.rbx-diagram svg{display:block;width:100%;height:auto}
+.rbx-diagram .rbx-tall{display:none;max-width:360px;margin:0 auto}
+.rbx-diagram .b{fill:#0f1118;stroke:var(--line2);stroke-width:1.5}
+.rbx-diagram .b.main{stroke:var(--accent2);stroke-width:2;fill:#101a2c}
+.rbx-diagram .t{fill:var(--text);font:700 22px var(--display)}
+.rbx-diagram .s{fill:var(--muted);font:500 13px var(--font)}
+.rbx-diagram .lb{fill:var(--text);font:600 15px var(--display)}
+.rbx-diagram .ls{fill:var(--muted);font:500 12px var(--font)}
+.rbx-diagram .l{fill:none;stroke-width:2.5}
+.rbx-diagram .dash{stroke-dasharray:7 6}
+.rbx-diagram .l-imp,.rbx-diagram .n-imp{stroke:var(--inst)}.rbx-diagram .m-imp{fill:var(--inst)}
+.rbx-diagram .l-exp,.rbx-diagram .n-exp{stroke:var(--accent2)}.rbx-diagram .m-exp{fill:var(--accent2)}
+.rbx-diagram .l-dir,.rbx-diagram .n-dir{stroke:var(--vocal)}.rbx-diagram .m-dir{fill:var(--vocal)}
+.rbx-diagram .l-usb,.rbx-diagram .n-usb{stroke:var(--drums)}.rbx-diagram .m-usb{fill:var(--drums)}
+.rbx-diagram .n{fill:#0b0c11;stroke-width:2}
+.rbx-diagram .nt{fill:var(--text);font:700 13px var(--mono)}
+.rbx-diagram figcaption{margin-top:14px}
+.rbx-legend{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14.5px;color:var(--muted);line-height:1.55}
+.rbx-legend b{font-weight:600}
+.rbx-legend .k-imp{color:var(--inst)}.rbx-legend .k-exp{color:var(--accent2)}.rbx-legend .k-dir{color:var(--vocal)}.rbx-legend .k-usb{color:var(--drums)}
+.rbx-block{max-width:960px;margin:90px auto 0}
+.rbx-block h3{font:700 clamp(24px,3vw,34px) var(--display);margin:10px 0 6px}
+@media (max-width:700px){.rbx-diagram .rbx-wide{display:none}.rbx-diagram .rbx-tall{display:block}.rbx-diagram{padding:16px 12px 6px}}
