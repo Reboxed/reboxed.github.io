@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téléchargement — Wiki Reboxed</title>
+<meta name="description" content="Fenêtre DOWNLOAD de Reboxed : YouTube, SoundCloud, Spotify, Deezer, playlists suivies, nouveautés, Ignorer.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=71">
+</head>
+<body>
+<header class="hero small">
+  <div class="container">
+    <span class="eyebrow">Wiki · Ta musique</span>
+    <h1><span class="line"><span>Téléchargement</span></span><span class="line"><span class="grad">et nouveautés.</span></span></h1>
+    <p class="lead">Une recherche ou un lien, et le morceau arrive analysé dans ta collection. Plus les nouveautés de ce que tu suis.</p>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="container">
+    <div class="wiki">
+    <nav class="wiki-nav" aria-label="Wiki">
+      <a class="wiki-home" href="wiki.html">Sommaire du wiki</a>
+      <h4>Commencer</h4>
+      <a href="wiki-demarrer.html">Bien démarrer</a>
+      <a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>
+      <h4>Comptes</h4>
+      <a href="wiki-comptes.html">Vue d’ensemble</a>
+      <a href="wiki-spotify.html">Spotify</a>
+      <a href="wiki-discogs.html">Discogs</a>
+      <a href="wiki-gemini.html">Gemini</a>
+      <a href="wiki-licence.html">Licence et beta</a>
+      <h4>Jouer</h4>
+      <a href="wiki-decks.html">Decks</a>
+      <a href="wiki-mixer.html">Mixer et effets</a>
+      <a href="wiki-stems.html">Stems</a>
+      <a href="wiki-sampler.html">Sampler et PADS</a>
+      <h4>Ta musique</h4>
+      <a href="wiki-bibliotheque.html">Bibliothèque</a>
+      <a href="wiki-telechargement.html" class="on">Téléchargement</a>
+      <a href="wiki-tags.html">Tags et noms</a>
+      <a href="wiki-automix.html">Suggestion et Automix</a>
+      <a href="wiki-paroles.html">Paroles</a>
+      <h4>Matériel</h4>
+      <a href="wiki-controleurs.html">Contrôleurs</a>
+      <a href="wiki-cle-usb.html">Clé USB et club</a>
+      <a href="wiki-preferences.html">Préférences et clavier</a>
+    </nav>
+      <article class="doc wiki-doc">
+<h2>La fenêtre DOWNLOAD</h2>
+        <ul>
+          <li>Choisis la source : <b>YouTube</b>, <b>SoundCloud</b>, <b>Spotify</b> ou <b>Deezer</b>. Un seul champ : une recherche, ou un lien (la bonne source est choisie toute seule ; un lien glissé sur l’appli marche aussi).</li>
+          <li>Une playlist, un album ou une page d’artiste liste ses morceaux : <b>Download all</b>, et <i>Add to a playlist named after it</i>.</li>
+          <li>Les morceaux arrivent nettoyés et analysés dans la collection (et dans la playlist <i>Downloads</i> si tu la gardes).</li>
+        </ul>
+        <h2>Déjà dans ta collection ?</h2>
+        <ul>
+          <li><b>✓ In collection</b> : mêmes noms et même durée. <i>Download all</i> ne le retélécharge pas.</li>
+          <li><b>≈ Maybe in collection</b> : mêmes noms, autre durée (autre edit ?). Il est téléchargé puis vérifié à l’oreille.</li>
+          <li>Un remix reste un autre morceau. Le petit bouton de téléchargement le prend quand même.</li>
+        </ul>
+        <h2>Spotify et Deezer</h2>
+        <p>Ils donnent les noms et durées ; chaque morceau est retrouvé sur YouTube (même titre, artiste et durée, pas de live ni de version accélérée). L’audio ne vient jamais de leurs serveurs. Deezer marche sans compte ; pour Spotify, voir <a href="wiki-spotify.html">Relier Spotify</a>.</p>
+        <h2>New releases (nouveautés)</h2>
+        <ul>
+          <li>Les nouvelles sorties des <b>chaînes suivies</b>, et les morceaux ajoutés à tes <b>playlists Spotify / Deezer suivies</b> (☆ Follow). Vérifiées au démarrage puis toutes les heures ; le badge « N new » s’affiche sur DOWNLOAD.</li>
+          <li><b>Ignorer</b> : à côté d’un morceau ✓ ou ≈, le retire des nouveautés pour de bon.</li>
+          <li><b>Marquer comme vu</b> sur une playlist suivie, et <b>Tout marquer comme vu</b> en haut : vide les nouveautés jusqu’aux prochaines sorties.</li>
+          <li><i>Find &amp; download all</i> cherche les nouveaux morceaux d’une playlist suivie et les range dans la playlist du même nom. Le × sur la puce ★ arrête de la suivre.</li>
+        </ul>
+        <h2>Outils nécessaires</h2>
+        <p>Le téléchargement utilise <b>yt-dlp</b>, <b>ffmpeg</b> et <b>deno</b>, à installer une fois : <b>Préférences ▸ Downloads ▸ Tools</b>. Qualité, dossier, nettoyeur de noms et longueur maximale (masquer les mixes de plus de N minutes) se règlent au même endroit.</p>
+        <p class="note">Ne télécharge que ce que tu as le droit de télécharger.</p>
+        <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=71"></script>
+</body>
+</html>

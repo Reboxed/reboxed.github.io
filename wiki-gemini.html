@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini — Wiki Reboxed</title>
+<meta name="description" content="Connecter Gemini à Reboxed : clé API gratuite, suggestion de morceaux et Automix IA.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=71">
+</head>
+<body>
+<header class="hero small">
+  <div class="container">
+    <span class="eyebrow">Wiki · Comptes</span>
+    <h1><span class="line"><span>Relier</span></span><span class="line"><span class="grad">Gemini.</span></span></h1>
+    <p class="lead">L’IA de Google, pour des suggestions de morceaux plus fines et un Automix qui prépare tout le set.</p>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="container">
+    <div class="wiki">
+    <nav class="wiki-nav" aria-label="Wiki">
+      <a class="wiki-home" href="wiki.html">Sommaire du wiki</a>
+      <h4>Commencer</h4>
+      <a href="wiki-demarrer.html">Bien démarrer</a>
+      <a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>
+      <h4>Comptes</h4>
+      <a href="wiki-comptes.html">Vue d’ensemble</a>
+      <a href="wiki-spotify.html">Spotify</a>
+      <a href="wiki-discogs.html">Discogs</a>
+      <a href="wiki-gemini.html" class="on">Gemini</a>
+      <a href="wiki-licence.html">Licence et beta</a>
+      <h4>Jouer</h4>
+      <a href="wiki-decks.html">Decks</a>
+      <a href="wiki-mixer.html">Mixer et effets</a>
+      <a href="wiki-stems.html">Stems</a>
+      <a href="wiki-sampler.html">Sampler et PADS</a>
+      <h4>Ta musique</h4>
+      <a href="wiki-bibliotheque.html">Bibliothèque</a>
+      <a href="wiki-telechargement.html">Téléchargement</a>
+      <a href="wiki-tags.html">Tags et noms</a>
+      <a href="wiki-automix.html">Suggestion et Automix</a>
+      <a href="wiki-paroles.html">Paroles</a>
+      <h4>Matériel</h4>
+      <a href="wiki-controleurs.html">Contrôleurs</a>
+      <a href="wiki-cle-usb.html">Clé USB et club</a>
+      <a href="wiki-preferences.html">Préférences et clavier</a>
+    </nav>
+      <article class="doc wiki-doc">
+<h2>Pourquoi le faire</h2>
+        <ul>
+          <li><b>✦ Ask Gemini</b> dans la suggestion de morceaux : Gemini reclasse les propositions et suggère des morceaux à découvrir ; un clic sur l’un d’eux le cherche dans la fenêtre de téléchargement.</li>
+          <li><b>Automix IA</b> : Gemini choisit l’ordre de la liste (tonalités voisines, paliers de tempo, énergie) et prépare chaque transition : point de sortie, point d’entrée, longueur et technique (fondu, échange des basses, filtre, coupure), phrase sur phrase (<a href="wiki-automix.html">détails</a>).</li>
+        </ul>
+        <p>Sans clé, la suggestion fonctionne quand même (calculée sur ton PC) et l’Automix classique aussi.</p>
+        <h2>Ce qu’il te faut</h2>
+        <p>Un compte Google et une <b>clé API Gemini</b>, gratuite dans les limites d’usage de Google.</p>
+        <h2>Étape par étape</h2>
+        <ol>
+          <li><b>Préférences ▸ Accounts ▸ Gemini ▸ Get a key</b> : Google AI Studio s’ouvre, connecte-toi.</li>
+          <li><b>Create API key</b>.</li>
+          <li>Copie la clé, colle-la dans Reboxed, <b>Save</b>.</li>
+          <li><b>Model</b> : laisse la valeur proposée. Si le modèle choisi est saturé, Reboxed réessaie, puis passe au modèle par défaut et au modèle léger.</li>
+        </ol>
+        <h2>Ce qui est envoyé</h2>
+        <p>Titres, artistes, BPM, tonalités, genres, durées, énergie, structure (intro, refrain, outro avec leurs mesures) et temps des cues. <b>Jamais l’audio</b>, jamais le chemin des fichiers. La clé est chiffrée sur ton ordinateur ; <b>Remove</b> l’efface, et tu peux la supprimer dans Google AI Studio.</p>
+        <h2>Problèmes courants</h2>
+        <ul>
+          <li><b>« high demand » / « no answer within 30 s »</b> : les serveurs de Google sont saturés. Reboxed essaie d’autres modèles ; sinon réessaie un peu plus tard.</li>
+          <li><b>« API key not valid »</b> : la clé a été supprimée ou mal collée.</li>
+          <li><b>Quota dépassé (429)</b> : la limite gratuite du moment est atteinte ; elle se libère toute seule.</li>
+        </ul>
+        <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=71"></script>
+</body>
+</html>

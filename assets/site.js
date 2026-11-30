@@ -1,20 +1,18 @@
 // Shared by every page: navigation, footer, scroll effects, reveal, tilt, lightbox, hero waves.
-const VERSION = '1.37.2';
+const VERSION = '1.38.0';
 const DOWNLOAD = `https://github.com/Vlocky1/Reboxed/releases/download/v${VERSION}/Reboxed-Setup-${VERSION}.exe`;
-const PAGES = [['index.html', 'Accueil'], ['fonctionnalites.html', 'Fonctionnalités'], ['stems.html', 'Stems'], ['materiel.html', 'Matériel & clé USB'], ['telecharger.html', 'Télécharger'], ['tarifs.html', 'Tarifs'], ['faq.html', 'FAQ']];
+const PAGES = [['index.html', 'Accueil'], ['fonctionnalites.html', 'Fonctionnalités'], ['stems.html', 'Stems'], ['materiel.html', 'Matériel & clé USB'], ['telecharger.html', 'Télécharger'], ['tarifs.html', 'Tarifs'], ['wiki.html', 'Wiki'], ['faq.html', 'FAQ']];
 window.REBOXED = { VERSION, DOWNLOAD };
 
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-  const here = location.pathname.split('/').pop() || 'index.html';
+  const here = (() => { const f = location.pathname.split('/').pop() || 'index.html'; return f.startsWith('wiki') ? 'wiki.html' : f; })();
 
   // ---- shared chrome ----
   document.body.insertAdjacentHTML('afterbegin', `
-    <div class="progress" id="progress"></div>
     <div class="bg"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
-    <div class="spot" id="spot"></div>
     <nav id="nav"><div class="container nav-in">
       <a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>re<b>box</b>ed</span></a>
       <div class="nav-links">${PAGES.slice(1).map(([href, label]) => `<a href="${href}"${href === here ? ' class="on"' : ''}>${label}</a>`).join('')}</div>
@@ -22,12 +20,12 @@ window.REBOXED = { VERSION, DOWNLOAD };
     </div></nav>`);
   document.body.insertAdjacentHTML('beforeend', `
     <footer><div class="container foot">
-      <div><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>re<b>box</b>ed</span></a><p style="margin-top:10px;max-width:320px">Logiciel DJ pour Windows, en beta ouverte gratuite. Le logiciel DJ, en mieux.</p><a class="insta" href="https://www.instagram.com/rebox.ed/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@rebox.ed</a></div>
+      <div><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>re<b>box</b>ed</span></a><p style="margin-top:10px;max-width:320px">Logiciel DJ pour Windows, en beta ouverte gratuite. Votre boîte, mieux que la leur.</p><a class="insta" href="https://www.instagram.com/rebox.ed/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@rebox.ed</a></div>
       <div><h4>Découvrir</h4><a href="fonctionnalites.html">Fonctionnalités</a><a href="stems.html">Stems</a><a href="materiel.html">Matériel &amp; clé USB</a></div>
-      <div><h4>Commencer</h4><a href="telecharger.html">Télécharger</a><a href="tarifs.html">Tarifs</a><a href="faq.html">FAQ</a><a href="https://github.com/Vlocky1/Reboxed/releases">Versions</a></div>
+      <div><h4>Commencer</h4><a href="telecharger.html">Télécharger</a><a href="wiki.html">Wiki</a><a href="tarifs.html">Tarifs</a><a href="faq.html">FAQ</a><a href="https://github.com/Vlocky1/Reboxed/releases">Versions</a></div>
       <div><h4>Légal</h4><a href="tarifs.html">Tarifs · Pricing</a><a href="conditions.html">Conditions · Terms</a><a href="confidentialite.html">Confidentialité · Privacy</a><a href="remboursement.html">Remboursement · Refunds</a></div>
       <div><h4>Contact</h4><a href="mailto:reboxed@proton.me">reboxed@proton.me</a><a href="https://www.instagram.com/rebox.ed/" target="_blank" rel="noopener">Instagram @rebox.ed</a><a href="https://github.com/Vlocky1/Reboxed">GitHub</a><a href="https://github.com/Vlocky1/Reboxed/issues">Signaler un bug</a><a data-donate hidden href="#">☕ Offrir un café</a></div>
-      <p class="legal">Reboxed ${VERSION} · Logiciel indépendant, non affilié à AlphaTheta / Pioneer DJ. Démo audio : « Hot Core », Alex Beroza ft. Snowflake, CC BY 3.0 (ccMixter).</p>
+      <p class="legal">Reboxed ${VERSION} · Reboxed est un logiciel indépendant et n'est ni affilié, ni sponsorisé, ni approuvé par AlphaTheta Corporation / Pioneer DJ. Rekordbox, Pioneer DJ, Numark et Launchpad sont des marques déposées de leurs propriétaires respectifs. Démo audio : « Hot Core », Alex Beroza ft. Snowflake, CC BY 3.0 (ccMixter).</p>
     </div></footer>
     <div class="lightbox" id="lightbox"><div><img id="lbImg" alt=""><p id="lbCap"></p></div></div>`);
   $$('[data-download]').forEach((a) => { a.href = DOWNLOAD; });
@@ -54,11 +52,10 @@ window.REBOXED = { VERSION, DOWNLOAD };
   const nav = $('#nav');
   $('.burger').addEventListener('click', () => nav.classList.toggle('open'));
 
-  // ---- scroll progress, nav background, spotlight, hero screenshot ----
-  const progress = $('#progress'); const spot = $('#spot'); const heroScreen = $('.screen');
+  // ---- nav background, hero screenshot ----
+  const heroScreen = $('.screen');
   const onScroll = () => {
     nav.classList.toggle('scrolled', scrollY > 20);
-    progress.style.width = `${(scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight)) * 100}%`;
     if (heroScreen) { const s = Math.min(1, scrollY / 600); heroScreen.style.transform = `rotateX(${18 * (1 - s)}deg) scale(${0.94 + 0.06 * s})`; }
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -88,7 +85,6 @@ window.REBOXED = { VERSION, DOWNLOAD };
   rail.addEventListener('pointerdown', (e) => { rail.setPointerCapture(e.pointerId); rail.classList.add('drag'); seek(e); });
   rail.addEventListener('pointermove', (e) => { if (rail.classList.contains('drag')) seek(e); });
   rail.addEventListener('pointerup', () => rail.classList.remove('drag'));
-  addEventListener('pointermove', (e) => { spot.style.left = `${e.clientX}px`; spot.style.top = `${e.clientY}px`; spot.style.opacity = 1; });
 
   // ---- split section titles into words (each one rises on reveal) ----
   $$('section h2').forEach((h) => {
@@ -152,7 +148,6 @@ window.REBOXED = { VERSION, DOWNLOAD };
       el.addEventListener('pointermove', (e) => {
         const r = el.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width; const y = (e.clientY - r.top) / r.height;
         el.style.transform = `perspective(1000px) rotateY(${(x - 0.5) * 8}deg) rotateX(${(0.5 - y) * 8}deg)`;
-        el.style.setProperty('--gx', `${x * 100}%`); el.style.setProperty('--gy', `${y * 100}%`);
       });
       el.addEventListener('pointerleave', () => { el.style.transform = ''; });
     });
@@ -225,7 +220,6 @@ window.REBOXED = { VERSION, DOWNLOAD };
     }
   });
 
-  $$('.card, .tile').forEach((c) => c.addEventListener('pointermove', (e) => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', `${e.clientX - r.left}px`); c.style.setProperty('--my', `${e.clientY - r.top}px`); }));
 
   // ---- lightbox ----
   const lb = $('#lightbox');
