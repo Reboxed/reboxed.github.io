@@ -1,6 +1,6 @@
 // Shared by every page: navigation, footer, scroll effects, reveal, tilt, lightbox, hero waves.
-const VERSION = '1.38.0';
-const DOWNLOAD = `https://github.com/Vlocky1/Reboxed/releases/download/v${VERSION}/Reboxed-Setup-${VERSION}.exe`;
+const VERSION = '1.38.1';
+const DOWNLOAD = `https://github.com/Reboxed/downloads/releases/download/v${VERSION}/Reboxed-Setup-${VERSION}.exe`;
 const PAGES = [['index.html', 'Accueil'], ['fonctionnalites.html', 'Fonctionnalités'], ['stems.html', 'Stems'], ['materiel.html', 'Matériel & clé USB'], ['telecharger.html', 'Télécharger'], ['tarifs.html', 'Tarifs'], ['wiki.html', 'Wiki'], ['faq.html', 'FAQ']];
 window.REBOXED = { VERSION, DOWNLOAD };
 
@@ -22,9 +22,9 @@ window.REBOXED = { VERSION, DOWNLOAD };
     <footer><div class="container foot">
       <div><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>re<b>box</b>ed</span></a><p style="margin-top:10px;max-width:320px">Logiciel DJ pour Windows, en beta ouverte gratuite. Votre boîte, mieux que la leur.</p><a class="insta" href="https://www.instagram.com/rebox.ed/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@rebox.ed</a></div>
       <div><h4>Découvrir</h4><a href="fonctionnalites.html">Fonctionnalités</a><a href="stems.html">Stems</a><a href="materiel.html">Matériel &amp; clé USB</a></div>
-      <div><h4>Commencer</h4><a href="telecharger.html">Télécharger</a><a href="wiki.html">Wiki</a><a href="tarifs.html">Tarifs</a><a href="faq.html">FAQ</a><a href="https://github.com/Vlocky1/Reboxed/releases">Versions</a></div>
+      <div><h4>Commencer</h4><a href="telecharger.html">Télécharger</a><a href="wiki.html">Wiki</a><a href="tarifs.html">Tarifs</a><a href="faq.html">FAQ</a><a href="https://github.com/Reboxed/downloads/releases">Versions</a></div>
       <div><h4>Légal</h4><a href="tarifs.html">Tarifs · Pricing</a><a href="conditions.html">Conditions · Terms</a><a href="confidentialite.html">Confidentialité · Privacy</a><a href="remboursement.html">Remboursement · Refunds</a></div>
-      <div><h4>Contact</h4><a href="mailto:reboxed@proton.me">reboxed@proton.me</a><a href="https://www.instagram.com/rebox.ed/" target="_blank" rel="noopener">Instagram @rebox.ed</a><a href="https://github.com/Vlocky1/Reboxed">GitHub</a><a href="https://github.com/Vlocky1/Reboxed/issues">Signaler un bug</a><a data-donate hidden href="#">☕ Offrir un café</a></div>
+      <div><h4>Contact</h4><a href="mailto:reboxed@proton.me">reboxed@proton.me</a><a href="https://www.instagram.com/rebox.ed/" target="_blank" rel="noopener">Instagram @rebox.ed</a><a href="https://github.com/Reboxed/downloads">GitHub</a><a href="https://github.com/Reboxed/downloads/issues">Signaler un bug</a><a data-donate hidden href="#">☕ Offrir un café</a></div>
       <p class="legal">Reboxed ${VERSION} · Reboxed est un logiciel indépendant et n'est ni affilié, ni sponsorisé, ni approuvé par AlphaTheta Corporation / Pioneer DJ. Rekordbox, Pioneer DJ, Numark et Launchpad sont des marques déposées de leurs propriétaires respectifs. Démo audio : « Hot Core », Alex Beroza ft. Snowflake, CC BY 3.0 (ccMixter).</p>
     </div></footer>
     <div class="lightbox" id="lightbox"><div><img id="lbImg" alt=""><p id="lbCap"></p></div></div>`);
