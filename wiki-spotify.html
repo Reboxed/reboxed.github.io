@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotify — Wiki Reboxed</title>
+<meta name="description" content="Connecter Spotify à Reboxed : créer son appli Spotify, Client ID et Secret, connecter son compte, sans Premium.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=71">
+</head>
+<body>
+<header class="hero small">
+  <div class="container">
+    <span class="eyebrow">Wiki · Comptes</span>
+    <h1><span class="line"><span>Relier</span></span><span class="line"><span class="grad">Spotify.</span></span></h1>
+    <p class="lead">Pour lire tes playlists Spotify en entier, suivre celles des autres, et chercher les infos d’un morceau sur Spotify.</p>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="container">
+    <div class="wiki">
+    <nav class="wiki-nav" aria-label="Wiki">
+      <a class="wiki-home" href="wiki.html">Sommaire du wiki</a>
+      <h4>Commencer</h4>
+      <a href="wiki-demarrer.html">Bien démarrer</a>
+      <a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>
+      <h4>Comptes</h4>
+      <a href="wiki-comptes.html">Vue d’ensemble</a>
+      <a href="wiki-spotify.html" class="on">Spotify</a>
+      <a href="wiki-discogs.html">Discogs</a>
+      <a href="wiki-gemini.html">Gemini</a>
+      <a href="wiki-licence.html">Licence et beta</a>
+      <h4>Jouer</h4>
+      <a href="wiki-decks.html">Decks</a>
+      <a href="wiki-mixer.html">Mixer et effets</a>
+      <a href="wiki-stems.html">Stems</a>
+      <a href="wiki-sampler.html">Sampler et PADS</a>
+      <h4>Ta musique</h4>
+      <a href="wiki-bibliotheque.html">Bibliothèque</a>
+      <a href="wiki-telechargement.html">Téléchargement</a>
+      <a href="wiki-tags.html">Tags et noms</a>
+      <a href="wiki-automix.html">Suggestion et Automix</a>
+      <a href="wiki-paroles.html">Paroles</a>
+      <h4>Matériel</h4>
+      <a href="wiki-controleurs.html">Contrôleurs</a>
+      <a href="wiki-cle-usb.html">Clé USB et club</a>
+      <a href="wiki-preferences.html">Préférences et clavier</a>
+    </nav>
+      <article class="doc wiki-doc">
+<h2>Pourquoi le faire</h2>
+        <ul>
+          <li><b>Playlists en entier.</b> Spotify ne donne la liste complète d’une playlist qu’à un compte connecté. Sans compte, Reboxed lit un lien de playlist mais n’en voit que les <b>100 premiers morceaux</b>.</li>
+          <li><b>♫ My playlists.</b> Dans la fenêtre DOWNLOAD, source Spotify : la liste de tes propres playlists, sans copier de lien.</li>
+          <li><b>Playlists suivies (☆ Follow).</b> Chaque morceau ajouté ensuite à une playlist suivie arrive dans <i>New releases</i> (<a href="wiki-telechargement.html">détails</a>). Connecté, le suivi voit toute la playlist.</li>
+          <li><b>Recherche Spotify</b> dans <i>Track information</i> et l’auto-tag : titres, artistes, albums et années tels que Spotify les écrit.</li>
+        </ul>
+        <p class="note">L’audio ne vient jamais de Spotify (il est protégé). Spotify donne seulement les noms et les durées ; chaque morceau est retrouvé sur YouTube, puis téléchargé avec le titre et l’artiste de Spotify.</p>
+        <h2>Ce qu’il te faut</h2>
+        <p>Spotify ne laisse lire ses données qu’à travers une <b>appli développeur</b>. Chaque personne utilise la sienne : Reboxed ne peut pas en fournir une commune. Spotify demande un <b>compte Premium</b> au propriétaire de l’appli. Pas de Premium ? Voir plus bas.</p>
+        <h2>Étape par étape</h2>
+        <ol>
+          <li>Dans Reboxed : <b>Préférences ▸ Accounts ▸ Spotify ▸ Open the Spotify dashboard</b>. Connecte-toi avec ton compte Spotify.</li>
+          <li><b>Create app</b>. Nom et description : ce que tu veux (par exemple « Reboxed perso »).</li>
+          <li><b>Redirect URI</b> : <code>http://127.0.0.1:8888/callback</code> (exactement, puis <i>Add</i>).</li>
+          <li>Coche <b>Web API</b>, accepte les conditions, <b>Save</b>.</li>
+          <li>Dans l’appli créée, <b>Settings</b> : copie le <b>Client ID</b>, puis <i>View client secret</i> et copie le <b>Client Secret</b>.</li>
+          <li>Colle les deux dans Reboxed, <b>Save</b>. L’état passe à <i>✓ Connected to Spotify</i>.</li>
+          <li><b>Connect my Spotify account…</b> : ton navigateur s’ouvre, accepte. C’est fait une fois pour toutes.</li>
+        </ol>
+        <h2>Sans compte Premium</h2>
+        <p>Un ami qui a Premium peut t’ajouter à son appli :</p>
+        <ol>
+          <li>Lui : dans son tableau de bord Spotify, son appli ▸ <b>User Management</b> ▸ ajoute ton nom et l’e-mail de ton compte Spotify (5 personnes au plus).</li>
+          <li>Il te donne le <b>Client ID</b> de son appli (pas le Secret).</li>
+          <li>Toi : colle le Client ID seul, laisse le Secret vide, <b>Save</b>, puis <b>Connect my Spotify account…</b> avec <b>ton</b> compte.</li>
+        </ol>
+        <h2>Problèmes courants</h2>
+        <ul>
+          <li><b>« INVALID_CLIENT: Invalid redirect URI »</b> : la Redirect URI de l’appli doit être exactement <code>http://127.0.0.1:8888/callback</code>.</li>
+          <li><b>Erreur 403 à la connexion</b> : ton compte n’est pas dans <i>User Management</i> de l’appli utilisée, ou son propriétaire n’a plus Premium.</li>
+          <li><b>Toujours 100 morceaux</b> : le Client ID est enregistré mais le compte n’est pas connecté (bouton <i>Connect my Spotify account…</i>).</li>
+          <li><b>« Les clés trouvées ici viennent d’un autre ordinateur »</b> : ta bibliothèque a été copiée ; entre tes propres clés.</li>
+        </ul>
+        <h2>Ce qui est envoyé</h2>
+        <p>Reboxed lit tes playlists et cherche des titres. Il ne modifie rien sur ton compte. Le Secret et le jeton de connexion sont chiffrés sur ton ordinateur. <b>Disconnect</b> ou <b>Remove</b> les efface ; tu peux aussi retirer l’accès depuis ton compte Spotify (<i>Apps</i>).</p>
+        <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=71"></script>
+</body>
+</html>

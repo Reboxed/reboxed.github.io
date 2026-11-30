@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reboxed et Rekordbox — Wiki Reboxed</title>
+<meta name="description" content="Interopérabilité entre Reboxed et Rekordbox : import XML, export XML, écriture dans la bibliothèque, clé USB.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=71">
+</head>
+<body>
+<header class="hero small">
+  <div class="container">
+    <span class="eyebrow">Wiki · Commencer</span>
+    <h1><span class="line"><span>Reboxed</span></span><span class="line"><span class="grad">et Rekordbox.</span></span></h1>
+    <p class="lead">Passer ta collection de l’un à l’autre, dans les deux sens, sans perdre tes cues ni tes playlists.</p>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="container">
+    <div class="wiki">
+    <nav class="wiki-nav" aria-label="Wiki">
+      <a class="wiki-home" href="wiki.html">Sommaire du wiki</a>
+      <h4>Commencer</h4>
+      <a href="wiki-demarrer.html">Bien démarrer</a>
+      <a href="wiki-rekordbox.html" class="on">Reboxed et Rekordbox</a>
+      <h4>Comptes</h4>
+      <a href="wiki-comptes.html">Vue d’ensemble</a>
+      <a href="wiki-spotify.html">Spotify</a>
+      <a href="wiki-discogs.html">Discogs</a>
+      <a href="wiki-gemini.html">Gemini</a>
+      <a href="wiki-licence.html">Licence et beta</a>
+      <h4>Jouer</h4>
+      <a href="wiki-decks.html">Decks</a>
+      <a href="wiki-mixer.html">Mixer et effets</a>
+      <a href="wiki-stems.html">Stems</a>
+      <a href="wiki-sampler.html">Sampler et PADS</a>
+      <h4>Ta musique</h4>
+      <a href="wiki-bibliotheque.html">Bibliothèque</a>
+      <a href="wiki-telechargement.html">Téléchargement</a>
+      <a href="wiki-tags.html">Tags et noms</a>
+      <a href="wiki-automix.html">Suggestion et Automix</a>
+      <a href="wiki-paroles.html">Paroles</a>
+      <h4>Matériel</h4>
+      <a href="wiki-controleurs.html">Contrôleurs</a>
+      <a href="wiki-cle-usb.html">Clé USB et club</a>
+      <a href="wiki-preferences.html">Préférences et clavier</a>
+    </nav>
+      <article class="doc wiki-doc">
+<p>Reboxed est un logiciel indépendant. Il lit et écrit les formats d’échange que Rekordbox utilise lui-même (fichier XML de collection, bibliothèque, clé USB pour lecteurs), pour que tu gardes ton travail quel que soit le logiciel.</p>
+        <h2>Vue d’ensemble</h2>
+        <table>
+          <thead><tr><th>Tu veux…</th><th>Dans Reboxed</th><th>Ce qui passe</th></tr></thead>
+          <tbody>
+            <tr><td>Récupérer ta collection Rekordbox</td><td>⋯ ▸ <i>Import a DJ library (XML)…</i></td><td>Morceaux et leurs infos, hot cues, memory cues, boucles, grilles, playlists, dossiers</td></tr>
+            <tr><td>Envoyer ton travail Reboxed vers Rekordbox (sûr)</td><td>⋯ ▸ <i>Export collection as XML…</i></td><td>Morceaux, infos, cues, grilles, playlists</td></tr>
+            <tr><td>Écrire directement dans la bibliothèque Rekordbox (expérimental)</td><td>⋯ ▸ <i>Write into my other DJ software’s library…</i></td><td>Morceaux, cues, grilles, playlists, analyse (formes d’onde en couleur)</td></tr>
+            <tr><td>Jouer en club sur des lecteurs</td><td>⋯ ▸ <i>Export to USB for DJ players…</i></td><td>Voir <a href="wiki-cle-usb.html">Clé USB et club</a></td></tr>
+          </tbody>
+        </table>
+
+        <h2>De Rekordbox vers Reboxed (import XML)</h2>
+        <ol>
+          <li>Dans Rekordbox : <b>Fichier ▸ Exporter la collection au format xml</b>. Enregistre le fichier.</li>
+          <li>Dans Reboxed : menu <b>⋯</b> du navigateur ▸ <b>Import a DJ library (XML)…</b>, choisis le fichier (ou glisse-le sur la fenêtre).</li>
+          <li>Reboxed affiche ce que contient le fichier (morceaux, playlists, cues, grilles…). Choisis :
+            <ul>
+              <li><b>Morceaux</b> : toute la collection, ou seulement ceux des playlists cochées ;</li>
+              <li><b>Morceaux déjà dans Reboxed</b> : le XML gagne, ou garder tes modifications (remplir seulement les champs vides) ;</li>
+              <li><b>Cues</b> : prendre celles importées, fusionner, ou garder les tiennes ;</li>
+              <li><b>Grilles</b> : les importer (Reboxed les garde quand il analyse) ;</li>
+              <li><b>Playlists</b> : dans un dossier « Imported » (un nouvel import le met à jour, sans doublons).</li>
+            </ul></li>
+          <li>Fichiers déplacés ? Reboxed les cherche et propose de les retrouver (autre lettre de disque, autre dossier).</li>
+        </ol>
+        <p><b>Passe :</b> titre, artiste, album, genre, compositeur, remixeur, label, mix, année, BPM, tonalité, commentaires, note, couleur, nombre d’écoutes, date d’ajout, hot cues A–H avec noms et couleurs, memory cues, boucles, grilles, playlists et dossiers.<br>
+        <b>Ne passe pas</b> (absent du fichier XML) : My Tags, historiques et formes d’onde. Reboxed redessine les formes d’onde en analysant l’audio, sans toucher à ta grille, tes cues ni ta tonalité.</p>
+
+        <h2>De Reboxed vers Rekordbox</h2>
+        <h3>Par fichier XML (recommandé)</h3>
+        <ol>
+          <li>Dans Reboxed : ⋯ ▸ <b>Export collection as XML…</b>.</li>
+          <li>Dans Rekordbox : <b>Préférences ▸ Avancé ▸ Base de données ▸ rekordbox xml</b>, choisis le fichier comme <i>bibliothèque importée</i>.</li>
+          <li>Dans le navigateur de Rekordbox, affiche l’arborescence <b>rekordbox xml</b> : clic droit sur une playlist ▸ <i>Importer la playlist</i>, ou glisse des morceaux dans ta collection.</li>
+        </ol>
+        <p>Rien n’est écrasé chez Rekordbox : tu choisis ce que tu importes. Il analysera ensuite les morceaux nouveaux pour lui.</p>
+        <h3>En écrivant dans sa bibliothèque (expérimental)</h3>
+        <p>Reboxed peut ajouter tes morceaux et playlists <b>directement</b> dans la bibliothèque de Rekordbox, déjà analysés (pas de nouvelle analyse là-bas, formes d’onde en couleur).</p>
+        <ol>
+          <li><b>Ferme Rekordbox</b> : Reboxed refuse d’écrire tant qu’il tourne.</li>
+          <li>⋯ ▸ <b>Write into my other DJ software’s library (experimental)…</b> Un avertissement s’affiche à chaque fois : coche « I understand the risk ».</li>
+          <li>Choisis des playlists ou toute la collection. Tout arrive dans un dossier <b>Reboxed</b>.</li>
+          <li>Avant d’écrire, Reboxed <b>garde une copie</b> de la bibliothèque. Si quelque chose échoue, elle est remise toute seule. Les copies sont listées dans la même fenêtre : <b>Restore</b> pour revenir en arrière, ✕ pour en supprimer une.</li>
+        </ol>
+        <p>Les morceaux déjà présents chez Rekordbox ne sont pas modifiés (ils reçoivent seulement des cues s’ils n’en ont pas). Cette fonction dépend du format interne de Rekordbox : une mise à jour de sa part peut la casser. Garde l’export XML comme solution sûre.</p>
+
+        <h2>Clé USB préparée par Rekordbox</h2>
+        <p>Si tu exportes vers une clé qui contient déjà une bibliothèque de lecteurs, Reboxed la <b>remplace</b> (une copie est gardée et l’export peut être annulé). Pour utiliser la même clé dans Rekordbox, donne-lui plutôt ta collection par XML. Détails dans <a href="wiki-cle-usb.html">Clé USB et club</a>.</p>
+
+        <h2>Ce que Reboxed ne fait pas</h2>
+        <ul>
+          <li>Il ne contourne aucune protection et ne se connecte à aucun compte Rekordbox ou AlphaTheta.</li>
+          <li>Il ne lit pas les historiques ni les My Tags (absents du XML).</li>
+        </ul>
+        <p class="note">Reboxed n’est ni affilié, ni sponsorisé, ni approuvé par AlphaTheta Corporation / Pioneer DJ. Rekordbox est une marque déposée de son propriétaire.</p>
+        <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=71"></script>
+</body>
+</html>

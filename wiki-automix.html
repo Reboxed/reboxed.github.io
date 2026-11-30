@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suggestion et Automix — Wiki Reboxed</title>
+<meta name="description" content="Track Suggestion, Automix et Automix IA (Gemini) dans Reboxed : comment ils choisissent et mixent.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=71">
+</head>
+<body>
+<header class="hero small">
+  <div class="container">
+    <span class="eyebrow">Wiki · Ta musique</span>
+    <h1><span class="line"><span>Suggestion</span></span><span class="line"><span class="grad">et Automix.</span></span></h1>
+    <p class="lead">Trouver le morceau suivant, et laisser Reboxed enchaîner une liste, avec ou sans IA.</p>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="container">
+    <div class="wiki">
+    <nav class="wiki-nav" aria-label="Wiki">
+      <a class="wiki-home" href="wiki.html">Sommaire du wiki</a>
+      <h4>Commencer</h4>
+      <a href="wiki-demarrer.html">Bien démarrer</a>
+      <a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>
+      <h4>Comptes</h4>
+      <a href="wiki-comptes.html">Vue d’ensemble</a>
+      <a href="wiki-spotify.html">Spotify</a>
+      <a href="wiki-discogs.html">Discogs</a>
+      <a href="wiki-gemini.html">Gemini</a>
+      <a href="wiki-licence.html">Licence et beta</a>
+      <h4>Jouer</h4>
+      <a href="wiki-decks.html">Decks</a>
+      <a href="wiki-mixer.html">Mixer et effets</a>
+      <a href="wiki-stems.html">Stems</a>
+      <a href="wiki-sampler.html">Sampler et PADS</a>
+      <h4>Ta musique</h4>
+      <a href="wiki-bibliotheque.html">Bibliothèque</a>
+      <a href="wiki-telechargement.html">Téléchargement</a>
+      <a href="wiki-tags.html">Tags et noms</a>
+      <a href="wiki-automix.html" class="on">Suggestion et Automix</a>
+      <a href="wiki-paroles.html">Paroles</a>
+      <h4>Matériel</h4>
+      <a href="wiki-controleurs.html">Contrôleurs</a>
+      <a href="wiki-cle-usb.html">Clé USB et club</a>
+      <a href="wiki-preferences.html">Préférences et clavier</a>
+    </nav>
+      <article class="doc wiki-doc">
+<h2>Track Suggestion</h2>
+        <ul>
+          <li>Point de départ : le deck master, un deck précis, ou le morceau sélectionné.</li>
+          <li><b>Keep the energy / Build up / Cool down</b> : garder, monter ou redescendre l’énergie.</li>
+          <li>Le classement mêle le son, la tonalité, le tempo, l’énergie et ce que tu enchaînes d’habitude (tes historiques). Les raisons des premiers choix s’affichent.</li>
+          <li><b>✦ Ask Gemini</b> (optionnel) : voir <a href="wiki-gemini.html">Gemini</a>.</li>
+        </ul>
+        <h2>Automix</h2>
+        <ul>
+          <li><b>AUTOMIX ▸ Start Automix with the current list</b> : joue la liste affichée à partir du morceau sélectionné, sur les decks 1 et 2.</li>
+          <li>Le morceau suivant est préchargé, calé sur le tempo, et entre <b>phrase sur phrase</b> : il démarre sur sa mesure en même temps qu’une phrase du morceau qui sort, et le mix dure la longueur choisie (<i>Crossfade length</i>).</li>
+          <li>Il utilise tes MIX IN / MIX OUT quand ils existent. <i>Repeat</i> et <i>Shuffle</i> dans le même menu.</li>
+        </ul>
+        <h2>Automix IA (Gemini)</h2>
+        <ol>
+          <li>Relie Gemini (<a href="wiki-gemini.html">Relier Gemini</a>).</li>
+          <li><b>AUTOMIX ▸ Start AI Automix</b>. Les morceaux dont la structure n’a jamais été analysée le sont d’abord (une fois).</li>
+          <li>Gemini reçoit pour chaque morceau : BPM, tonalité, énergie, grille, structure (intro, refrain, outro avec leurs mesures) et tes cues. Reboxed lui propose des points de sortie et d’entrée calés sur les phrases ; Gemini choisit l’ordre, les points, la longueur et la technique.</li>
+          <li>Chaque transition fait jouer <b>une phrase de 32 temps de chaque morceau ensemble</b> (64 si demandé, court pour une coupure), terminée avant la fin de la musique.</li>
+        </ol>
+        <p><b>Techniques</b> : fondu au crossfader ; <b>bass swap</b> (le morceau entrant sans basses, échange des basses sur le premier temps du milieu) ; <b>filtre</b> (le sortant filtré, l’entrant qui s’ouvre) ; <b>coupure</b> sur le premier temps.</p>
+        <p><i>AI Automix: keep the list order</i> garde ton ordre : Gemini ne règle que les transitions. Le statut de l’Automix affiche « AI ».</p>
+        <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=71"></script>
+</body>
+</html>
