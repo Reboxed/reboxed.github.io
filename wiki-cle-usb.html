@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clé USB et club — Wiki Reboxed</title>
-<meta name="description" content="Export sur clé USB pour lecteurs de club, déplacer sa collection sur une clé, envoyer vers un autre Reboxed.">
+<title>Jouer en club — Wiki Reboxed</title>
+<meta name="description" content="Jouer en club avec Reboxed : mixer sur un contrôleur, ou préparer la clé USB des lecteurs de club avec Rekordbox.">
 <meta name="theme-color" content="#08080b">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=73">
+<link rel="stylesheet" href="assets/site.css?v=74">
 </head>
 <body>
 <header class="hero small">
   <div class="container">
     <span class="eyebrow">Wiki · Matériel</span>
-    <h1><span class="line"><span>Clé USB</span></span><span class="line"><span class="grad">et club.</span></span></h1>
-    <p class="lead">Préparer une clé pour les lecteurs de club, et emporter toute ta collection.</p>
+    <h1><span class="line"><span>Jouer</span></span><span class="line"><span class="grad">en club.</span></span></h1>
+    <p class="lead">Avec ton contrôleur et ton ordinateur, Reboxed mixe. Sur les platines du club, ta clé USB se prépare avec Rekordbox.</p>
   </div>
 </header>
 <section style="padding-top:0">
@@ -46,21 +46,27 @@
       <a href="wiki-paroles.html">Paroles</a>
       <h4>Matériel</h4>
       <a href="wiki-controleurs.html">Contrôleurs</a>
-      <a href="wiki-cle-usb.html" class="on">Clé USB et club</a>
+      <a href="wiki-cle-usb.html" class="on">Jouer en club</a>
       <a href="wiki-preferences.html">Préférences et clavier</a>
     </nav>
       <article class="doc wiki-doc">
-<h2>Exporter pour les lecteurs de club</h2>
+<h2>Deux cas</h2>
+        <table>
+          <thead><tr><th>Ce qu’il y a au club</th><th>Ce que tu fais</th></tr></thead>
+          <tbody>
+            <tr><td><b>Rien, ou une table de mixage</b> : tu ramènes ton matériel</td><td>Tu mixes avec <b>Reboxed</b> sur ton ordinateur et ton contrôleur (<a href="wiki-controleurs.html">contrôleurs</a>).</td></tr>
+            <tr><td><b>Des lecteurs de club</b> ou une <b>platine autonome</b> (tout-en-un qui lit une clé, sans ordinateur)</td><td>Tu joues sur leur clé USB, <b>préparée par Rekordbox</b> à partir de ta collection Reboxed (ci-dessous).</td></tr>
+          </tbody>
+        </table>
+        <p>Reboxed ne pilote pas les platines autonomes et ne prépare pas lui-même la clé des lecteurs : c’est le rôle de Rekordbox. Reboxed sert à travailler tes sons (tri, tags, cues, grilles, stems, playlists) et à mixer avec un contrôleur.</p>
+        <h2>Préparer la clé des lecteurs de club</h2>
         <ol>
-          <li>Branche la clé. Menu ⋯ ▸ <b>Export to USB for DJ players…</b></li>
-          <li>Choisis les playlists. Reboxed copie les morceaux et écrit la base que lisent les lecteurs (<span class="mono">export.pdb</span>), avec grilles, <b>hot cues colorées</b>, memory cues, boucles et formes d’onde.</li>
+          <li>Dans Reboxed : ⋯ ▸ <b>Play in a club (USB drive)…</b></li>
+          <li><b>Write into my other DJ software…</b> : tes morceaux et playlists arrivent dans Rekordbox, dans un dossier <b>Reboxed</b>, déjà analysés, cues et grilles comprises (Rekordbox doit être fermé, une copie de sécurité est faite à chaque fois). Ou <b>Export collection as XML…</b>, la voie la plus sûre.</li>
+          <li>Ouvre Rekordbox et exporte ta clé USB comme d’habitude.</li>
         </ol>
-        <ul>
-          <li>Si la clé contient déjà une bibliothèque de lecteurs, elle est <b>remplacée</b> : une copie est gardée et l’export peut être <b>annulé</b> (rien n’est supprimé : les fichiers de Reboxed sont mis de côté dans un dossier <i>reboxed-undone-&lt;date&gt;</i>, l’ancienne bibliothèque revient).</li>
-          <li>Ferme Rekordbox pendant l’export : Reboxed refuse d’écrire sur la clé tant qu’il tourne.</li>
-          <li>Pour utiliser la même collection dans Rekordbox, passe plutôt par le XML (<a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>).</li>
-        </ul>
-        <p class="note">L’export est vérifié avec des outils, pas encore sur un lecteur de club. Essaie ta clé avant une date importante et garde une sauvegarde.</p>
+        <p>Les détails des deux façons de passer ta collection à Rekordbox : <a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>.</p>
+        <p class="note">Tu as exporté une clé avec une ancienne version de Reboxed ? La fenêtre <i>Play in a club (USB drive)</i> propose de la remettre comme avant (rien n’est supprimé).</p>
         <h2>Toute ta collection sur une clé</h2>
         <p>⋯ ▸ <b>Move my collection to a USB drive…</b> : déplace ta musique et garde cues, playlists, analyses et stems. Pratique pour jouer depuis plusieurs ordinateurs.</p>
         <h2>Vers un autre Reboxed</h2>
@@ -70,6 +76,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=73"></script>
+<script src="assets/site.js?v=74"></script>
 </body>
 </html>

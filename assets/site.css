@@ -420,3 +420,4 @@ h2.split.in .w>span{transform:none;filter:none;opacity:1}
 .rbx-block{max-width:960px;margin:90px auto 0}
 .rbx-block h3{font:700 clamp(24px,3vw,34px) var(--display);margin:10px 0 6px}
 @media (max-width:700px){.rbx-diagram .rbx-wide{display:none}.rbx-diagram .rbx-tall{display:block}.rbx-diagram{padding:16px 12px 6px}}
+.rbx-diagram .l-ctl,.rbx-diagram .n-ctl{stroke:#b48cff}.rbx-diagram .m-ctl{fill:#b48cff}.rbx-legend .k-ctl{color:#b48cff}
