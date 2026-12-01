@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matériel &amp; clé USB — Reboxed</title>
-<meta name="description" content="Ce que ton contrôleur fait avec son logiciel d'origine, il le fait aussi avec Reboxed. Export sur clé USB pour lecteurs de club, bibliothèque sur clé.">
+<title>Matériel — Reboxed</title>
+<meta name="description" content="Ce que ton contrôleur fait avec son logiciel d'origine, il le fait aussi avec Reboxed. En club : ton contrôleur, ou la clé USB des lecteurs préparée par Rekordbox.">
 <meta name="theme-color" content="#08080b">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=73">
+<link rel="stylesheet" href="assets/site.css?v=74">
 </head>
 <body>
 <header class="hero small">
@@ -43,7 +43,7 @@
           <tr><td><b>Numark Party Mix III</b></td><td>Contrôleur 2 decks</td><td><span class="st th">En théorie</span></td><td>Fait d'après la Party Mix II (le mapping de la III n'est pas encore publié) : jogs, 8 pads, stems, EQ, filtre.</td></tr>
           <tr><td><b>Numark DJ2GO2 Touch</b></td><td>Contrôleur de poche</td><td><span class="st th">En théorie</span></td><td>Jogs tactiles, 4 pads (CUES, AUTO LOOP, MANUAL LOOP, SAMPLER), volumes, navigation.</td></tr>
           <tr><td><b>Novation Launchpad X</b></td><td>Pads (sampler)</td><td><span class="st ok">Testé</span></td><td>Le panneau PADS : 64 pads de sampler, mode instrument (clavier dans la tonalité du morceau), light show RGB personnalisable.</td></tr>
-          <tr><td><b>Lecteurs de club</b> (format de clé USB des lecteurs Pioneer DJ)</td><td>Clé USB</td><td><span class="st th">En théorie</span></td><td>Morceaux, grilles, hot cues colorées, memory cues, boucles, formes d'onde, réglages des lecteurs. Vérifié avec des lecteurs du format, pas encore sur un vrai lecteur.</td></tr>
+          <tr><td><b>Lecteurs de club et platines autonomes</b> (tout-en-un qui lit une clé, sans ordinateur)</td><td>Clé USB</td><td><span class="st any">Via Rekordbox</span></td><td>Pas pilotés par Reboxed. La clé se prépare dans Rekordbox : Reboxed lui envoie ta collection, cues et playlists comprises (<a href="#rekordbox">voir plus bas</a>).</td></tr>
           <tr><td><b>Autre contrôleur MIDI</b></td><td>Contrôleur</td><td><span class="st any">MIDI learn</span></td><td>Reconnu comme appareil MIDI : assigne chaque bouton dans Préférences ▸ MIDI (MIDI learn), ou joue au clavier.</td></tr>
           <tr><td><b>Carte son</b></td><td>Audio</td><td><span class="st ok">Oui</span></td><td>Toute sortie audio Windows pour le master ; casque sur une 2<sup>e</sup> sortie ou sur une carte 4 canaux (sorties 3/4).</td></tr>
         </tbody>
@@ -66,16 +66,15 @@
 
     <div class="feature" id="usb-club">
       <div class="f-text reveal">
-        <span class="eyebrow">Lecteurs de club</span>
-        <h3>Une clé prête pour le club</h3>
+        <span class="eyebrow">En club</span>
+        <h3>Ton contrôleur, ou la clé de Rekordbox</h3>
         <ul>
-          <li><span>Base <span class="mono">export.pdb</span>, grilles, <b>hot cues colorées</b>, memory cues, boucles, formes d'onde.</span></li>
-          <li><span>Réglages des lecteurs et de la table (My Settings).</span></li>
-          <li><span>Toute la collection ou seulement des playlists. Un export existant est sauvegardé.</span></li>
+          <li><span><b>Pas de platines au club ?</b> Tu ramènes ton contrôleur et ton ordinateur, et tu mixes avec Reboxed.</span></li>
+          <li><span><b>Des lecteurs de club ou une platine autonome ?</b> Ta clé USB se prépare dans Rekordbox : Reboxed lui envoie ta collection, déjà analysée, cues et playlists comprises.</span></li>
+          <li><span>Reboxed sert à travailler tes sons (tri, tags, cues, grilles, stems, playlists) et à mixer avec un contrôleur.</span></li>
         </ul>
-        <p class="note">Vérifié avec des lecteurs indépendants du format, pas encore sur un vrai lecteur Pioneer.</p>
       </div>
-      <figure class="shot tilt reveal d1" data-full="assets/shots/21-usb-export.webp" data-cap="Export sur clé USB"><img src="assets/shots/21-usb-export.webp" alt="Export sur clé USB" loading="lazy"></figure>
+      <figure class="shot tilt reveal d1" data-full="assets/shots/26-write-other-software.webp" data-cap="Envoi de la collection vers Rekordbox"><img src="assets/shots/26-write-other-software.webp" alt="Envoi de la collection vers Rekordbox" loading="lazy"></figure>
     </div>
 
     <div class="feature rev" id="usb">
@@ -93,42 +92,51 @@
     <div class="rbx-block reveal" id="rekordbox">
       <span class="eyebrow">Rekordbox</span>
       <h3>Reboxed et Rekordbox</h3>
-      <p class="lead">Ta collection passe de l’un à l’autre, dans les deux sens. <a class="link-more" href="wiki-rekordbox.html">Tout le détail</a></p>
+      <p class="lead">Ta collection passe de l’un à l’autre, dans les deux sens. La clé USB du club se fait dans Rekordbox. <a class="link-more" href="wiki-rekordbox.html">Tout le détail</a></p>
       <figure class="rbx-diagram">
-  <svg class="rbx-wide" viewBox="0 0 960 380" role="img" aria-labelledby="rbx-w-t">
-  <title id="rbx-w-t">Échanges entre Rekordbox, Reboxed et une clé USB pour lecteurs de club</title>
-  <defs><marker id="w-imp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-imp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-exp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-exp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-dir" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-dir" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-usb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-usb" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-  <g><rect class="b" x="20" y="140" width="210" height="100" rx="16"/><text class="t" x="125" y="186" text-anchor="middle">Rekordbox</text><text class="s" x="125" y="208" text-anchor="middle">sur ton ordinateur</text></g>
-  <g><rect class="b main" x="375" y="140" width="210" height="100" rx="16"/><text class="t" x="480" y="186" text-anchor="middle">Reboxed</text><text class="s" x="480" y="208" text-anchor="middle">ta collection</text></g>
-  <g><rect class="b" x="730" y="140" width="210" height="100" rx="16"/><text class="t" x="835" y="186" text-anchor="middle">Clé USB</text><text class="s" x="835" y="208" text-anchor="middle">pour les lecteurs de club</text></g>
-  <path class="l l-imp" d="M230,165 C285,75 320,75 372,162" marker-end="url(#w-imp)"/>
-  <g><circle class="n n-imp" cx="300" cy="98" r="13"/><text class="nt" x="300" y="102.5" text-anchor="middle">1</text></g><text class="lb" x="300" y="62" text-anchor="middle">Import XML</text>
-  <path class="l l-exp" d="M375,190 L233,190" marker-end="url(#w-exp)"/>
-  <g><circle class="n n-exp" cx="304" cy="190" r="13"/><text class="nt" x="304" y="194.5" text-anchor="middle">2</text></g><text class="lb" x="304" y="224" text-anchor="middle">Export XML</text>
-  <path class="l l-dir dash" d="M372,218 C320,320 285,320 233,218" marker-end="url(#w-dir)"/>
+  <svg class="rbx-wide" viewBox="0 0 960 560" role="img" aria-labelledby="rbx-w-t">
+  <title id="rbx-w-t">Reboxed avec ton contrôleur, Rekordbox, et la clé USB des lecteurs de club exportée par Rekordbox</title>
+  <defs><marker id="w-imp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-imp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-exp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-exp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-dir" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-dir" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-usb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-usb" d="M0,0 L10,5 L0,10 z"/></marker><marker id="w-ctl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-ctl" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+  <g><rect class="b main" x="20" y="140" width="210" height="100" rx="16"/><text class="t" x="125" y="186" text-anchor="middle">Reboxed</text><text class="s" x="125" y="208" text-anchor="middle">ta collection</text></g>
+  <g><rect class="b" x="375" y="140" width="210" height="100" rx="16"/><text class="t" x="480" y="186" text-anchor="middle">Rekordbox</text><text class="s" x="480" y="208" text-anchor="middle">sur ton ordinateur</text></g>
+  <g><rect class="b" x="730" y="140" width="210" height="100" rx="16"/><text class="t" x="835" y="186" text-anchor="middle">Clé USB</text><text class="s" x="835" y="208" text-anchor="middle">lecteurs · platines autonomes</text></g>
+  <g><rect class="b" x="20" y="440" width="210" height="100" rx="16"/><text class="t" x="125" y="486" text-anchor="middle">Ton contrôleur</text><text class="s" x="125" y="508" text-anchor="middle">branché à l’ordinateur</text></g>
+  <path class="l l-imp" d="M372,165 C320,75 285,75 233,162" marker-end="url(#w-imp)"/>
+  <g><circle class="n n-imp" cx="302" cy="98" r="13"/><text class="nt" x="302" y="102.5" text-anchor="middle">1</text></g><text class="lb" x="302" y="62" text-anchor="middle">Import XML</text>
+  <path class="l l-exp" d="M230,190 L372,190" marker-end="url(#w-exp)"/>
+  <g><circle class="n n-exp" cx="302" cy="190" r="13"/><text class="nt" x="302" y="194.5" text-anchor="middle">2</text></g><text class="lb" x="302" y="224" text-anchor="middle">Export XML</text>
+  <path class="l l-dir dash" d="M233,218 C285,320 320,320 372,218" marker-end="url(#w-dir)"/>
   <g><circle class="n n-dir" cx="302" cy="293" r="13"/><text class="nt" x="302" y="297.5" text-anchor="middle">3</text></g><text class="lb" x="302" y="337" text-anchor="middle">Écriture directe</text><text class="ls" x="302" y="356" text-anchor="middle">expérimental · copie de sécurité</text>
   <path class="l l-usb" d="M585,190 L727,190" marker-end="url(#w-usb)"/>
-  <g><circle class="n n-usb" cx="656" cy="190" r="13"/><text class="nt" x="656" y="194.5" text-anchor="middle">4</text></g><text class="lb" x="656" y="160" text-anchor="middle">Export clé USB</text><text class="ls" x="656" y="224" text-anchor="middle">grilles, cues, ondes</text>
+  <g><circle class="n n-usb" cx="656" cy="190" r="13"/><text class="nt" x="656" y="194.5" text-anchor="middle">4</text></g><text class="lb" x="656" y="160" text-anchor="middle">Export USB</text><text class="ls" x="656" y="224" text-anchor="middle">fait par Rekordbox</text>
+  <path class="l l-ctl" d="M125,243 L125,437" marker-start="url(#w-ctl)" marker-end="url(#w-ctl)"/>
+  <g><circle class="n n-ctl" cx="125" cy="395" r="13"/><text class="nt" x="125" y="399.5" text-anchor="middle">5</text></g><text class="lb" x="150" y="391" text-anchor="start">Mixer</text><text class="ls" x="150" y="409" text-anchor="start">quand le club n’a pas de platines</text>
 </svg>
-  <svg class="rbx-tall" viewBox="0 0 360 600" role="img" aria-labelledby="rbx-t-t">
-  <title id="rbx-t-t">Échanges entre Rekordbox, Reboxed et une clé USB pour lecteurs de club</title>
-  <defs><marker id="t-imp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-imp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-exp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-exp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-dir" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-dir" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-usb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-usb" d="M0,0 L10,5 L0,10 z"/></marker></defs>
-  <g><rect class="b" x="60" y="10" width="240" height="86" rx="16"/><text class="t" x="180" y="49" text-anchor="middle">Rekordbox</text><text class="s" x="180" y="71" text-anchor="middle">sur ton ordinateur</text></g>
-  <g><rect class="b main" x="60" y="262" width="240" height="86" rx="16"/><text class="t" x="180" y="301" text-anchor="middle">Reboxed</text><text class="s" x="180" y="323" text-anchor="middle">ta collection</text></g>
-  <g><rect class="b" x="60" y="504" width="240" height="86" rx="16"/><text class="t" x="180" y="543" text-anchor="middle">Clé USB</text><text class="s" x="180" y="565" text-anchor="middle">lecteurs de club</text></g>
-  <path class="l l-imp" d="M110,96 L110,258" marker-end="url(#t-imp)"/><g><circle class="n n-imp" cx="110" cy="178" r="13"/><text class="nt" x="110" y="182.5" text-anchor="middle">1</text></g>
-  <path class="l l-exp" d="M180,262 L180,100" marker-end="url(#t-exp)"/><g><circle class="n n-exp" cx="180" cy="178" r="13"/><text class="nt" x="180" y="182.5" text-anchor="middle">2</text></g>
-  <path class="l l-dir dash" d="M250,262 L250,100" marker-end="url(#t-dir)"/><g><circle class="n n-dir" cx="250" cy="178" r="13"/><text class="nt" x="250" y="182.5" text-anchor="middle">3</text></g>
-  <path class="l l-usb" d="M180,348 L180,500" marker-end="url(#t-usb)"/><g><circle class="n n-usb" cx="180" cy="424" r="13"/><text class="nt" x="180" y="428.5" text-anchor="middle">4</text></g>
+  <svg class="rbx-tall" viewBox="0 0 360 760" role="img" aria-labelledby="rbx-t-t">
+  <title id="rbx-t-t">Reboxed avec ton contrôleur, Rekordbox, et la clé USB des lecteurs de club exportée par Rekordbox</title>
+  <defs><marker id="t-imp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-imp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-exp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-exp" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-dir" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-dir" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-usb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-usb" d="M0,0 L10,5 L0,10 z"/></marker><marker id="t-ctl" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m-ctl" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+  <g><rect class="b" x="60" y="10" width="240" height="86" rx="16"/><text class="t" x="180" y="49" text-anchor="middle">Ton contrôleur</text><text class="s" x="180" y="71" text-anchor="middle">branché à l’ordinateur</text></g>
+  <g><rect class="b main" x="60" y="182" width="240" height="86" rx="16"/><text class="t" x="180" y="221" text-anchor="middle">Reboxed</text><text class="s" x="180" y="243" text-anchor="middle">ta collection</text></g>
+  <g><rect class="b" x="60" y="434" width="240" height="86" rx="16"/><text class="t" x="180" y="473" text-anchor="middle">Rekordbox</text><text class="s" x="180" y="495" text-anchor="middle">sur ton ordinateur</text></g>
+  <g><rect class="b" x="60" y="664" width="240" height="86" rx="16"/><text class="t" x="180" y="703" text-anchor="middle">Clé USB</text><text class="s" x="180" y="725" text-anchor="middle">lecteurs · platines autonomes</text></g>
+  <path class="l l-ctl" d="M180,99 L180,179" marker-start="url(#t-ctl)" marker-end="url(#t-ctl)"/><g><circle class="n n-ctl" cx="180" cy="139" r="13"/><text class="nt" x="180" y="143.5" text-anchor="middle">5</text></g>
+  <path class="l l-imp" d="M110,434 L110,272" marker-end="url(#t-imp)"/><g><circle class="n n-imp" cx="110" cy="352" r="13"/><text class="nt" x="110" y="356.5" text-anchor="middle">1</text></g>
+  <path class="l l-exp" d="M180,268 L180,430" marker-end="url(#t-exp)"/><g><circle class="n n-exp" cx="180" cy="352" r="13"/><text class="nt" x="180" y="356.5" text-anchor="middle">2</text></g>
+  <path class="l l-dir dash" d="M250,268 L250,430" marker-end="url(#t-dir)"/><g><circle class="n n-dir" cx="250" cy="352" r="13"/><text class="nt" x="250" y="356.5" text-anchor="middle">3</text></g>
+  <path class="l l-usb" d="M180,520 L180,660" marker-end="url(#t-usb)"/><g><circle class="n n-usb" cx="180" cy="590" r="13"/><text class="nt" x="180" y="594.5" text-anchor="middle">4</text></g>
 </svg>
   <figcaption><ol class="rbx-legend">
   <li><b class="k-imp">1 · Import XML</b> : Rekordbox exporte sa collection en XML, Reboxed la reprend (morceaux, cues, grilles, playlists).</li>
   <li><b class="k-exp">2 · Export XML</b> : Reboxed écrit un fichier XML que Rekordbox ouvre comme bibliothèque importée. La voie sûre.</li>
   <li><b class="k-dir">3 · Écriture directe</b> : Reboxed ajoute morceaux et playlists dans la bibliothèque de Rekordbox fermé, déjà analysés. Expérimental, avec une copie de sécurité à chaque fois.</li>
-  <li><b class="k-usb">4 · Export clé USB</b> : une clé prête pour les lecteurs de club, avec grilles, hot cues colorées et formes d’onde.</li>
+  <li><b class="k-usb">4 · Export USB</b> : la clé des lecteurs de club et des platines autonomes se fait toujours dans Rekordbox.</li>
+  <li><b class="k-ctl">5 · Mixer</b> : quand le club n’a pas de platines, tu ramènes ton contrôleur et tu mixes avec Reboxed sur ton ordinateur.</li>
 </ol></figcaption>
 </figure>
     </div><!-- /rbx -->
+
+
+
   </div>
 </section>
 
@@ -139,6 +147,6 @@
     <a class="btn btn-primary magnetic" data-download href="telecharger.html">Télécharger</a>
   </div>
 </section>
-<script src="assets/site.js?v=73"></script>
+<script src="assets/site.js?v=74"></script>
 </body>
 </html>
