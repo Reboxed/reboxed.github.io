@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLANNER — Wiki Reboxed</title>
+<meta name="description" content="PLANNER dans Reboxed : carte de la bibliothèque, plan de set avec courbe d’énergie, transitions notées, suggestions.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=76">
+</head>
+<body>
+<header class="hero small">
+  <div class="container">
+    <span class="eyebrow">Wiki · Ta musique</span>
+    <h1><span class="line"><span>Préparer</span></span><span class="line"><span class="grad">un set.</span></span></h1>
+    <p class="lead">Le PLANNER place tous tes morceaux sur une carte pour préparer un set à l’avance : tu choisis, tu ordonnes, Reboxed note chaque transition.</p>
+  </div>
+</header>
+<section style="padding-top:0">
+  <div class="container">
+    <div class="wiki">
+    <nav class="wiki-nav" aria-label="Wiki">
+      <a class="wiki-home" href="wiki.html">Sommaire du wiki</a>
+      <h4>Commencer</h4>
+      <a href="wiki-demarrer.html">Bien démarrer</a>
+      <a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>
+      <h4>Comptes</h4>
+      <a href="wiki-comptes.html">Vue d’ensemble</a>
+      <a href="wiki-spotify.html">Spotify</a>
+      <a href="wiki-discogs.html">Discogs</a>
+      <a href="wiki-gemini.html">Gemini</a>
+      <a href="wiki-licence.html">Licence et beta</a>
+      <h4>Jouer</h4>
+      <a href="wiki-decks.html">Decks</a>
+      <a href="wiki-mixer.html">Mixer et effets</a>
+      <a href="wiki-stems.html">Stems</a>
+      <a href="wiki-sampler.html">Sampler et PADS</a>
+      <h4>Ta musique</h4>
+      <a href="wiki-bibliotheque.html">Bibliothèque</a>
+      <a href="wiki-telechargement.html">Téléchargement</a>
+      <a href="wiki-tags.html">Tags et noms</a>
+      <a href="wiki-automix.html">Suggestion et Automix</a>
+      <a href="wiki-planner.html" class="on">PLANNER</a>
+      <a href="wiki-paroles.html">Paroles</a>
+      <h4>Matériel</h4>
+      <a href="wiki-controleurs.html">Contrôleurs</a>
+      <a href="wiki-cle-usb.html">Jouer en club</a>
+      <a href="wiki-preferences.html">Préférences et clavier</a>
+    </nav>
+      <article class="doc wiki-doc">
+<h2>L’activer</h2>
+        <p>Le PLANNER est une extension : <b>Préférences ▸ Mods / Plugins ▸ Extensions ▸ PLANNER</b>. Il apparaît ensuite dans la liste des modes de la barre du haut, après LIBRARY. <b>Espace</b> ramène aux decks. Désactivé, tes plans sont gardés.</p>
+        <h2>La carte</h2>
+        <ul>
+          <li><b>Carte du son</b> : les morceaux qui sonnent pareil sont proches, à partir de l’analyse audio (timbre, attaques, basses, aigus, tempo, énergie).</li>
+          <li><b>Tempo × énergie</b> : BPM de gauche à droite, énergie de bas en haut.</li>
+          <li><b>Roue des tonalités</b> : la roue Camelot, mineur dedans, majeur dehors ; les voisines se mixent bien.</li>
+          <li>Couleur au choix : tonalité, énergie ou genre. La recherche éclaire les morceaux trouvés.</li>
+          <li><b>Clic</b> : ajouter au plan · <b>Maj+glisser</b> : choisir une zone (l’ajouter, en faire une playlist) · <b>glisser</b> : se déplacer · <b>molette</b> : zoom · <b>double-clic</b> : toute la carte · <b>clic droit</b> : écouter, charger sur un deck.</li>
+          <li>La liste au-dessus de la carte montre toute la collection ou une seule playlist. Les morceaux pas encore analysés n’ont pas de place : lance l’analyse.</li>
+        </ul>
+        <h2>Le plan</h2>
+        <ul>
+          <li>Un onglet par set ; <b>+</b> en crée un, double-clic pour renommer.</li>
+          <li>Le plan trace son chemin sur la carte et affiche : nombre de morceaux, durée (et durée mixée environ), BPM, énergie.</li>
+          <li>L’<b>énergie</b> (1 à 10) est calculée depuis l’analyse et comparée au reste de ta bibliothèque.</li>
+          <li>Entre deux morceaux, une note : ✓ tonalités compatibles, ↑ montée (+2 sur la roue), ✗ tonalités qui jurent, l’écart de tempo en % et l’écart d’énergie. Vert, orange, rouge selon le mélange.</li>
+          <li><b>Courbe visée</b> : warm-up, peak time, vagues ou closing. <b>Ordre intelligent</b> réordonne le plan pour suivre la courbe avec des transitions douces (le premier morceau ne bouge pas).</li>
+          <li>Glisse les morceaux pour les réordonner. <b>Enregistrer en playlist</b> le met dans ta bibliothèque, prêt pour les decks, l’Automix ou ta clé USB.</li>
+        </ul>
+        <h2>Les suggestions</h2>
+        <ul>
+          <li><b>Morceau suivant</b> : ce qui suit la fin du plan (les derniers morceaux comptent le plus) en tenant compte de la courbe visée. Clic droit ▸ <i>Suggestions après ce morceau</i> part d’un autre morceau.</li>
+          <li><b>Assortis</b> : ce qui va avec l’ensemble du plan, sans ordre.</li>
+          <li><b>Écoute au survol</b> : survoler un morceau le joue, dans le casque s’il est réglé, sinon dans les haut-parleurs.</li>
+        </ul>
+        <p>Tout se calcule sur ton ordinateur, à partir de tes propres morceaux.</p>
+        <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=76"></script>
+</body>
+</html>
