@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=80">
+<link rel="stylesheet" href="assets/site.css?v=81">
 </head>
 <body>
 <header class="hero small">
@@ -67,13 +67,20 @@
         <ul>
           <li><b>Free board</b>, à côté de <b>Map</b> : un tableau où rien n’est trié. Dépose des morceaux depuis les suggestions, le plan ou la bibliothèque, ou clic droit sur la carte ▸ <i>Put on the board</i>.</li>
           <li>Glisse une carte pour la placer où tu veux, glisse le fond pour te déplacer. La place de chaque carte est gardée avec le plan.</li>
-          <li><b>Zoom</b> : molette, ou les boutons <b>−</b> / <b>+</b> en haut du tableau (de 20 à 160 %) ; <b>See all</b> cadre toutes les cartes.</li>
+          <li>Le tableau n’a <b>pas de bords</b> : glisse le fond pour aller où tu veux, aussi loin que tu veux. <b>Zoom</b> : molette, ou <b>−</b> / <b>+</b> en haut (de 10 à 200 %) ; <b>See all</b> cadre toutes les cartes.</li>
           <li>Double-clic : ajouter au plan (la carte prend son numéro) · clic droit : écouter, charger sur un deck, retirer du tableau.</li>
-          <li><b>Lier deux morceaux</b> : survole une carte, tire son <b>●</b> (bord droit) jusqu’à une autre carte. Un trait les relie, avec la note de la transition et ton <b>commentaire</b> (le moment, l’effet, l’EQ…). Clic sur l’étiquette pour l’écrire ; clic droit pour ajouter les deux au plan dans cet ordre ou supprimer la liaison.</li>
+          <li><b>Lier deux morceaux</b> : survole une carte, tire son <b>●</b> (bord droit) jusqu’à une autre carte. Un trait les relie, avec la note de la transition et ton <b>commentaire</b> (le moment, l’effet, l’EQ…). Clic sur l’étiquette pour l’écrire. Sur l’étiquette, <b>✕</b> supprime la liaison et <b>⤵</b> met <b>toute la chaîne</b> de morceaux liés dans le plan, dans l’ordre, en un clic. Clic droit : <i>Make a new plan from the chain</i> en fait un nouveau plan (avec ses cartes et ses liaisons).</li>
         </ul>
         <h2>Le panneau de droite</h2>
-        <p>Le bouton <b>Panel</b> le masque pour donner toute la place à la carte ou au tableau. En haut du panneau, <b>Stats</b>, <b>Curve</b>, <b>Playlist</b> et <b>Suggestions</b> masquent chacun leur bloc : la liste du plan prend la place et montre plus de morceaux à la fois, pratique quand le PLANNER est sous les decks.</p>
+        <p>Le bouton <b>Panel</b> le masque pour donner toute la place à la carte ou au tableau. Tire son bord gauche pour l’élargir, et les barres entre les blocs pour changer leur hauteur (double-clic : taille par défaut). En haut du panneau, <b>Stats</b>, <b>Curve</b>, <b>Playlist</b> et <b>Suggestions</b> masquent chacun leur bloc : la liste du plan prend la place et montre plus de morceaux à la fois, pratique quand le PLANNER est sous les decks.</p>
         <p>Le bloc <b>Playlist</b> affiche une playlist de ta bibliothèque (ou toute la collection), avec un filtre : glisse ses morceaux sur le tableau libre ou dans le plan, ou clique pour les ajouter au plan.</p>
+        <h2>La grille</h2>
+        <ul>
+          <li><b>Grid</b>, à côté de Map et Free board : tous les morceaux en jaquettes, avec leur BPM, tonalité, énergie (E) et dansabilité (D).</li>
+          <li>Filtres : deux curseurs pour une tranche de <b>dansabilité</b> (0 à 100) et une d’<b>énergie</b> (1 à 10), une plage de <b>BPM</b> (le double et la moitié comptent), et les <b>tonalités</b> à cocher. <b>Reset</b> remet tout.</li>
+          <li>Clic : ajouter au plan · glisser : sur le tableau ou dans le plan. <i>+ All to the plan</i> / <i>+ All on the board</i> prennent tout ce qui est affiché.</li>
+          <li>La <b>dansabilité</b> se calcule depuis l’audio : tempo dans la zone de danse, pulsation régulière, présence des basses, niveau stable. Elle colore aussi la carte (<i>Colour: danceability</i>) et existe en colonne dans la collection (clic droit sur l’en-tête).</li>
+        </ul>
         <h2>Sous les decks</h2>
         <p>Le bouton <b>PLANNER</b> de la barre du haut (avec FX, MIXER, SAMPLER) affiche le PLANNER sous les decks, à la place de la bibliothèque, dans les modes CLASSIC et PERFORMANCE. Re-clique pour retrouver la bibliothèque.</p>
         <h2>Le plan</h2>
@@ -97,6 +104,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=80"></script>
+<script src="assets/site.js?v=81"></script>
 </body>
 </html>
