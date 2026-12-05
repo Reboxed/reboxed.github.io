@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=82">
+<link rel="stylesheet" href="assets/site.css?v=83">
 </head>
 <body>
 <header class="hero small">
@@ -73,11 +73,18 @@
         </ol>
         <p><b>Techniques</b> : fondu au crossfader ; <b>bass swap</b> (le morceau entrant sans basses, échange des basses sur le premier temps du milieu) ; <b>filtre</b> (le sortant filtré, l’entrant qui s’ouvre) ; <b>coupure</b> sur le premier temps.</p>
         <p><i>AI Automix: keep the list order</i> garde ton ordre : Gemini ne règle que les transitions. Le statut de l’Automix affiche « AI ».</p>
+        <h2>Garder un set IA pour le rejouer</h2>
+        <ul>
+          <li>Quand Gemini a fini son plan, clique <b>Save this set</b> dans la notification (ou <b>AUTOMIX ▸ Save the AI set as a playlist…</b>). Une playlist de la collection est créée, marquée <b>✦</b>.</li>
+          <li>Elle garde l’ordre de Gemini et <b>chaque transition</b> : point de sortie, point d’entrée, longueur et technique.</li>
+          <li>Pour la rejouer : ouvre la playlist et lance <b>AUTOMIX ▸ Start Automix with the current list</b>, ou clic droit sur la playlist ▸ <b>Play this AI set</b>. Les transitions se font toutes seules, sans redemander à Gemini (ni clé, ni internet).</li>
+          <li>Si tu changes l’ordre, les paires déplacées se mixent avec l’Automix habituel ; les autres gardent la transition de Gemini. Clic droit ▸ <i>Forget its AI transitions</i> en fait une playlist normale.</li>
+        </ul>
         <p class="wiki-foot">Une erreur, une question ? <a href="mailto:reboxed@proton.me">reboxed@proton.me</a> · <a href="wiki.html">Sommaire du wiki</a></p>
       </article>
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=82"></script>
+<script src="assets/site.js?v=83"></script>
 </body>
 </html>
