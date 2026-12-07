@@ -1,5 +1,5 @@
 // Shared by every page: navigation, footer, scroll effects, reveal, tilt, lightbox, hero waves.
-const VERSION = '1.45.1';
+const VERSION = '1.46.0';
 const DOWNLOAD = `https://github.com/Reboxed/downloads/releases/download/v${VERSION}/Reboxed-Setup-${VERSION}.exe`;
 const PAGES = [['index.html', 'Accueil'], ['fonctionnalites.html', 'Fonctionnalités'], ['stems.html', 'Stems'], ['materiel.html', 'Matériel'], ['telecharger.html', 'Télécharger'], ['tarifs.html', 'Tarifs'], ['wiki.html', 'Wiki'], ['faq.html', 'FAQ']];
 window.REBOXED = { VERSION, DOWNLOAD };
