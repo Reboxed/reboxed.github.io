@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=89">
+<link rel="stylesheet" href="assets/site.css?v=90">
 </head>
 <body>
 <header class="hero small">
@@ -57,11 +57,16 @@
           <li><b>MASTER</b> : ce deck donne le tempo. <b>BEAT SYNC</b> : se cale sur le master (tempo et phase). <b>KEY SYNC</b> : prend une tonalité compatible avec le master.</li>
           <li><b>Menu grille</b> : poser le premier temps à la tête de lecture, décaler de 10 ms ou d’un temps, BPM ×2 / ÷2, ±0,01, tap tempo, grille constante, verrouiller, réanalyser. Glisse une action sur la barre pour l’y épingler.</li>
           <li><b>Menu ⋯</b> : Instant Double (copie l’autre deck à la même position), cues depuis les phrases, décaler les phrases, DRUM SWAP, MIX IN / MIX OUT, éjecter, autoriser le chargement sur un deck qui joue.</li>
+          <li><b>BPM</b> : la case rouge à côté des boutons de grille. Tape un BPM et Entrée : la grille change, le temps sous la tête de lecture ne bouge pas, et les phrases suivent (décalées si le changement est petit, réanalysées sinon).</li>
+          <li><b>Mesures</b> : le compteur à côté du temps montre la mesure et le temps (3.2 = mesure 3, temps 2). <b>Menu grille ▸ Set bar 1.1 at play head</b> pose la mesure 1.1 ; avant elle, les mesures sont négatives.</li>
+          <li>Un morceau chargé attend sur la mesure 1.1, ou sur son premier cue / sa première boucle (<b>Préférences ▸ Decks &amp; Mixer</b>).</li>
           <li><b>Chargement</b> : une barre sur l’aperçu du deck montre où en est le morceau (lecture, décodage, analyse la première fois, préparation). Quand un autre deck joue, le chargement prend son temps et laisse le processeur au son : pas de grésillement.</li>
         </ul>
         <h2>Jog et tempo</h2>
         <ul>
           <li><b>Jog</b> : BPM au centre. Tourner = pitch bend ; en mode vinyle = scratch. À la souris, le trait suit exactement ta main.</li>
+          <li>Le jog et la tête de lecture vont jusqu’à 30 s <b>avant le début</b> et après la fin : du silence, pour caler le départ d’avance.</li>
+          <li><b>Backspin / frontspin</b> : lâche le jog en le lançant, le disque continue puis ralentit. Le petit potard <b>SPIN</b> règle la durée (à zéro, le disque s’arrête avec la main).</li>
           <li><b>6 / 10 / 16 / W</b> : plage du fader de tempo. Double-clic sur le fader = zéro.</li>
           <li><b>Q</b> quantize, <b>MT</b> master tempo (la tonalité ne bouge pas avec le tempo), <b>SLIP</b>, <b>REV</b>, <b>CENSOR</b> (maintenu : à l’envers, puis retour où le morceau en serait).</li>
           <li><b>CUE</b> et <b>▶❚❚</b> comme sur un lecteur ; CUE maintenu à l’arrêt = pré-écoute.</li>
@@ -86,6 +91,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=89"></script>
+<script src="assets/site.js?v=90"></script>
 </body>
 </html>
