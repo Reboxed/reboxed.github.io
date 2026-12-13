@@ -1,5 +1,5 @@
 {
-  "_comment": "Read by the Reboxed app and by the site. https links only. donateUrl: donations; buyUrl: lifetime licence; betaKeyRequired: true makes the beta ask for a free beta key (Reboxed 1.17.2+), false lets everyone in without a key; betaKeyUrl: the free beta key checkout (read by 1.17.2+; the old name betaUrl made 1.17.0 ask for a key, so it stays out while the beta needs no key); price: shown in the app; betaDiscount: text shown to beta testers when the beta ends. betaEndsAt: last day of the open beta, YYYY-MM-DD (read by Reboxed 1.33+; beta keys stop the next day at midnight). dodoProductId: the lifetime licence at Dodo Payments (Reboxed 1.34+); dodoBetaProductId: the free beta key at Dodo (Reboxed 1.34.1+), its keys stop with the beta. Lemon Squeezy keys keep working.",
+  "_comment": "Read by the Reboxed app and by the site. https links only. donateUrl: donations; buyUrl: lifetime licence; betaKeyRequired: true makes the beta ask for a free beta key (Reboxed 1.17.2+), false lets everyone in without a key; betaKeyUrl: the free beta key checkout (read by 1.17.2+; the old name betaUrl made 1.17.0 ask for a key, so it stays out while the beta needs no key); price: shown in the app; betaDiscount: text shown to beta testers when the beta ends. betaEndsAt: last day of the open beta, YYYY-MM-DD (read by Reboxed 1.33+; beta keys stop the next day at midnight). dodoProductId: the lifetime licence at Dodo Payments (Reboxed 1.34+); dodoBetaProductId: the free beta key at Dodo (Reboxed 1.34.1+), its keys stop with the beta. Lemon Squeezy keys keep working. dodoPackProductId / packUrl / packPrice: the Reboxed + Relighted pack, one key for both apps (Reboxed 1.51+).",
   "donateUrl": "https://ko-fi.com/reboxed",
   "buyUrl": "https://checkout.dodopayments.com/buy/pdt_0NsHIOSRfFGFzVqkzq5ca?quantity=1",
   "betaKeyRequired": true,
@@ -8,5 +8,8 @@
   "betaDiscount": "",
   "betaEndsAt": "2027-01-31",
   "dodoProductId": "pdt_0NsHIOSRfFGFzVqkzq5ca",
-  "dodoBetaProductId": "pdt_0NsUxzJBBnEqtA4jnmpwP"
+  "dodoBetaProductId": "pdt_0NsUxzJBBnEqtA4jnmpwP",
+  "dodoPackProductId": "pdt_0Nu0hvfxq9Ms3jNnfZdtl",
+  "packUrl": "https://checkout.dodopayments.com/buy/pdt_0Nu0hvfxq9Ms3jNnfZdtl?quantity=1",
+  "packPrice": "9 €"
 }

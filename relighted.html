@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relighted — des visuels qui suivent ton set</title>
+<meta name="description" content="Relighted : logiciel de VJing relié à Reboxed. Les visuels réagissent aux decks, aux stems, à ta platine et au son. Éditeur de nœuds, IA Gemini ou Claude Code. Gratuit en beta, 5 €, pack 9 €.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="assets/relighted-logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=92">
+</head>
+<body>
+<header class="hero small">
+  <canvas id="heroWave"></canvas>
+  <div class="container" style="position:relative">
+    <span class="eyebrow"><img src="assets/relighted-logo.svg" alt="" style="width:18px;height:18px;vertical-align:-4px;margin-right:6px">Relighted · beta</span>
+    <h1><span class="line"><span>Tes visuels</span></span><span class="line"><span class="grad">suivent ton set.</span></span></h1>
+    <p class="lead">Relighted est le logiciel de visuels de Reboxed. Chaque effet peut bouger avec le temps, les stems, ta platine ou le son.</p>
+    <p style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn btn-primary magnetic" href="https://github.com/Reboxed/relighted/releases/download/v0.1.0/Relighted-Setup-0.1.0.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg><span>Relighted-Setup-0.1.0.exe</span> <small>121 Mo</small></a>
+      <a class="btn btn-ghost" href="https://checkout.dodopayments.com/buy/pdt_0Nu0gPAsyj4JOdU2NiUx3?quantity=1" target="_blank" rel="noopener">Clé beta gratuite</a>
+    </p>
+    <p class="note">Windows 10 / 11 · gratuit jusqu'au 31 mars 2027 inclus avec une clé beta · Reboxed 1.51 ou plus pour le lien</p>
+  </div>
+</header>
+
+<section style="padding-top:10px">
+  <div class="container">
+    <figure class="shot reveal" data-full="assets/shots/relighted-editor.webp" data-cap="L'éditeur : chaque nœud est une image calculée par la carte graphique"><img src="assets/shots/relighted-editor.webp" alt="L'éditeur de Relighted" loading="lazy"></figure>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="feature" style="margin-top:0">
+      <div class="f-text reveal">
+        <span class="eyebrow">Relié à Reboxed</span>
+        <h3>Ce que tu joues, tu le vois</h3>
+        <ul>
+          <li><span><b>Le temps et la mesure</b> du deck master : un flash sur chaque temps, un changement à chaque mesure.</span></li>
+          <li><span><b>Les stems</b> : la batterie fait pulser une forme, la basse fait respirer le zoom, la voix change les couleurs.</span></li>
+          <li><span><b>Ta platine</b> : jog, faders, crossfader, pads et boutons. Mode « Learn » : tu bouges un contrôle, le réglage s'y attache.</span></li>
+          <li><span><b>Le son</b> d'une carte son ou d'un micro, si tu joues avec un autre logiciel.</span></li>
+        </ul>
+        <p class="note">Tout reste sur ton ordinateur : Reboxed parle à Relighted en local, rien ne passe par internet.</p>
+      </div>
+      <div class="f-text reveal d1">
+        <span class="eyebrow">Éditeur de nœuds</span>
+        <h3>Tu branches, ça s'allume</h3>
+        <ul>
+          <li><span>31 nœuds : tunnel, plasma, grille, étoiles, barres, texte, image, kaléidoscope, feedback, glitch, strobe, décalage RGB…</span></li>
+          <li><span>Un aperçu en direct sur chaque nœud, une sortie plein écran sur l'écran de ton choix.</span></li>
+          <li><span>Un nœud de code (GLSL) pour écrire tes propres effets.</span></li>
+          <li><span>Trois patchs de départ qui réagissent tout de suite.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="allgrid">
+      <div class="card reveal"><h3><i>✦</i>IA Gemini</h3><p>Décris un effet ou une ambiance : Gemini écrit le shader, le patch ou l'image. Avec ta propre clé, gardée chiffrée sur ton PC.</p></div>
+      <div class="card reveal d1"><h3><i>🤖</i>Ton agent IA</h3><p>Claude Code se branche en un copier-coller (serveur MCP inclus) : il construit et règle ton patch en le regardant.</p></div>
+      <div class="card reveal d2"><h3><i>🎟️</i>5 € ou pack à 9 €</h3><p>Relighted seul 5 €, ou le pack Reboxed + Relighted à 9 € avec une seule clé. Gratuit pendant la beta. <a href="tarifs.html">Tarifs</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="doc">
+      <h2>Démarrer</h2>
+      <ol>
+        <li>Prends ta <a href="https://checkout.dodopayments.com/buy/pdt_0Nu0gPAsyj4JOdU2NiUx3?quantity=1" target="_blank" rel="noopener">clé beta gratuite</a> (juste ton e-mail).</li>
+        <li>Installe Relighted et colle la clé au premier lancement.</li>
+        <li>Ouvre Reboxed 1.51 ou plus : Relighted le trouve tout seul (Préférences ▸ Decks &amp; Mixer ▸ Visuels).</li>
+        <li>Choisis un patch de départ, puis <b>▶ OUTPUT</b> pour l'envoyer sur le deuxième écran ou le projecteur.</li>
+      </ol>
+      <hr>
+      <span class="lang">English</span>
+      <h2>Relighted</h2>
+      <p>Visuals that move with your DJ set. A node-based VJ app for Windows, linked to Reboxed: every effect can follow the beat, the bar, the stems (drums, bass, other, vocals), your controller (jog, faders, pads) or a sound input. Gemini writes shaders, patches and images; Claude Code can drive it through the bundled MCP server. Free during the beta until 31 March 2027 (with a free beta key), then €5 for life, or €9 for the Reboxed + Relighted pack (one key for both).</p>
+    </div>
+  </div>
+</section>
+<script src="assets/site.js?v=92"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "_comment": "Read by the Relighted app. Same fields as app-config.json. betaEndsAt: last day of the Relighted open beta (YYYY-MM-DD).",
+  "donateUrl": "https://ko-fi.com/reboxed",
+  "buyUrl": "https://checkout.dodopayments.com/buy/pdt_0Nu0fsl46mnJFcyzmIkSn?quantity=1",
+  "betaKeyRequired": true,
+  "betaKeyUrl": "https://checkout.dodopayments.com/buy/pdt_0Nu0gPAsyj4JOdU2NiUx3?quantity=1",
+  "price": "5 €",
+  "betaDiscount": "",
+  "betaEndsAt": "2027-03-31",
+  "dodoProductId": "pdt_0Nu0fsl46mnJFcyzmIkSn",
+  "dodoBetaProductId": "pdt_0Nu0gPAsyj4JOdU2NiUx3",
+  "dodoPackProductId": "pdt_0Nu0hvfxq9Ms3jNnfZdtl",
+  "packUrl": "https://checkout.dodopayments.com/buy/pdt_0Nu0hvfxq9Ms3jNnfZdtl?quantity=1",
+  "packPrice": "9 €"
+}
