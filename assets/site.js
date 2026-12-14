@@ -134,7 +134,7 @@ window.REBOXED = { VERSION, DOWNLOAD };
   // ---- marquee ----
   const mq = $('#marquee');
   if (mq) {
-    const words = ['Jogs 33⅓','Stems FAST & HQ', 'Passerelle Rekordbox', 'Import XML', 'YouTube & SoundCloud', 'Deezer & Spotify', 'Auto-tag', 'Nettoyeur de noms', '16 Beat FX', 'Color FX', 'Sampler', 'Automix', 'REC', 'Contrôleurs MIDI','Beta gratuite', 'Intelligent Playlists', 'Camelot', 'Phrases', '8 thèmes', 'Licence à vie'];
+    const words = ['Léger · 127 Mo', 'Fluide', 'Stems sur ton PC', 'Paroles en direct', 'Téléchargement intégré', 'Noms propres', 'Une seule collection', 'Rekordbox dans les deux sens', 'PLANNER', 'Automix IA', 'MCP', 'Fiable', 'Tes contrôleurs', 'Sans abonnement'];
     mq.innerHTML = [...words, ...words].map((w) => `<span>${w}</span>`).join('');
   }
 

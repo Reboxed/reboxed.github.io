@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reboxed — Logiciel DJ pour Windows</title>
-<meta name="description" content="Logiciel DJ pour Windows, en beta ouverte gratuite : decks avec jogs, stems par IA, ton contrôleur reconnu tout seul, ta collection Rekordbox importée et renvoyée en un clic.">
+<meta name="description" content="Logiciel DJ léger et fluide pour Windows : stems calculés sur ton PC, paroles en direct, téléchargement intégré, une seule collection, Rekordbox dans les deux sens. Beta ouverte gratuite.">
 <meta property="og:title" content="Reboxed — Logiciel DJ pour Windows">
 <meta property="og:description" content="Logiciel DJ pour Windows, en beta ouverte gratuite.">
 <meta property="og:image" content="assets/shots/01-performance.webp">
@@ -13,7 +13,7 @@
 <link rel="preload" as="image" href="assets/shots/01-performance.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=97">
+<link rel="stylesheet" href="assets/site.css?v=98">
 </head>
 <body>
 <header class="hero">
@@ -21,7 +21,7 @@
   <div class="container" style="position:relative">
     <span class="pill"><b>v<span data-version></span></b> Beta ouverte gratuite · Windows</span>
     <h1><span class="line"><span>Votre boîte,</span></span><span class="line"><span class="grad">mieux que la leur.</span></span></h1>
-    <p class="lead"><strong>Le logiciel DJ léger (127 Mo) et sans abonnement.</strong> Travaille tes sons sur Windows, mixe avec ton contrôleur, et passe ta collection à Rekordbox en un clic pour la clé USB du club. Gratuit pendant la beta (jusqu'au 31 janvier 2027), puis 5 € une fois, à vie.</p>
+    <p class="lead"><strong>Léger, fluide, fiable.</strong> 127 Mo, pensé pour ne pas ramer, même sur un portable. Tes stems sont calculés sur ton ordinateur, ta collection tient en un seul endroit, et elle passe à Rekordbox en un clic pour la clé du club. Gratuit pendant la beta (jusqu'au 31 janvier 2027), puis 5 € une fois, à vie.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary magnetic" data-download href="telecharger.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg>Télécharger pour Windows</a>
       <a class="btn btn-ghost magnetic" href="#demo" data-demo-play>▶ Écouter la démo</a>
@@ -36,12 +36,10 @@
   </div>
   <div class="container">
     <div class="stats">
-      <div class="stat reveal"><b data-count="4">0</b><span>stems par IA</span></div>
-      <div class="stat reveal d1"><b data-count="16">0</b><span>Beat FX</span></div>
-      <div class="stat reveal d2"><b data-count="16">0</b><span>hot cues</span></div>
-      <div class="stat reveal d3"><b data-count="16">0</b><span>slots de sampler</span></div>
-      <div class="stat reveal d2"><b data-count="8">0</b><span>thèmes</span></div>
-      <div class="stat reveal d3"><b data-count="2">0</b><span>mois de beta gratuite</span></div>
+      <div class="stat reveal"><b data-count="127">0</b><span>Mo à installer</span></div>
+      <div class="stat reveal d1"><b data-count="4">0</b><span>stems calculés sur ton PC</span></div>
+      <div class="stat reveal d2"><b data-count="1">0</b><span>seule collection</span></div>
+      <div class="stat reveal d3"><b data-count="0">0</b><span>compte, 0 abonnement</span></div>
     </div>
   </div>
   <div class="marquee"><div class="marquee-in" id="marquee"></div></div>
@@ -52,7 +50,7 @@
     <div class="center reveal">
       <span class="eyebrow">Démo en direct</span>
       <h2>Coupe la voix. <span class="grad">En plein mix.</span></h2>
-      <p class="lead">Les vrais stems calculés par Reboxed. Essaie.</p>
+      <p class="lead">De vrais stems, calculés par Reboxed sur l'ordinateur. Rien n'est envoyé sur internet. Essaie.</p>
     </div>
     <div data-stems-player></div>
     <p class="center reveal" style="margin-top:22px"><a class="link-more" href="stems.html">Comment ça marche</a></p>
@@ -61,30 +59,46 @@
 
 <section class="scrolltext-wrap">
   <div class="container">
-    <p class="scrolltext">Gratuit pendant la beta. Sans compte. Sans abonnement : ensuite, 5 € une fois, à vie. Tout ce que tu fais dans ton logiciel habituel, avec ton contrôleur. Reboxed appartient à ceux qui mixent avec.</p>
+    <p class="scrolltext">Léger. Fluide. Tes stems restent sur ton PC, ta collection tient en un seul endroit. Gratuit pendant la beta, puis 5 € une fois, à vie. Reboxed appartient à ceux qui mixent avec.</p>
   </div>
 </section>
 
 <section>
   <div class="container">
-    <div class="center reveal"><span class="eyebrow">L'essentiel</span><h2>Tout pour mixer.</h2></div>
+    <div class="center reveal"><span class="eyebrow">Ce qui change</span><h2>Ce qu'il fait <span class="grad">autrement.</span></h2></div>
     <div class="tiles">
-      <a class="tile reveal" href="fonctionnalites.html#decks">
-        <div class="t-text"><span class="eyebrow">Decks</span><h3>Des jogs qui tournent</h3><p>BPM et calibres au centre du jog, 16 hot cues, sync, scratch.</p></div>
-        <div class="t-img"><img src="assets/shots/22-song-loaded.webp" alt="Deux decks avec jogs" loading="lazy"></div>
+      <a class="tile reveal" href="stems.html">
+        <div class="t-text"><span class="eyebrow">Stems</span><h3>Calculés sur ton PC</h3><p>Voix, instruments, basse, batterie : séparés sur ton ordinateur. Rien ne part sur internet, ça marche hors ligne.</p></div>
+        <div class="t-img"><img src="assets/shots/23-song-stems.webp" alt="Stems sur un deck" loading="lazy"></div>
       </a>
       <a class="tile reveal d1" href="fonctionnalites.html#telechargement">
-        <div class="t-text"><span class="eyebrow">Noms</span><h3>Des titres propres</h3><p>Nettoie automatiquement les tags parasites et sépare artiste et titre.</p></div>
+        <div class="t-text"><span class="eyebrow">Téléchargement</span><h3>Dans le logiciel</h3><p>Colle un lien ou cherche un titre : le morceau arrive dans ta collection, prêt à mixer.</p></div>
+        <div class="t-img"><img src="assets/shots/07-download-search.webp" alt="Recherche et téléchargement" loading="lazy"></div>
+      </a>
+      <a class="tile reveal" href="fonctionnalites.html#telechargement">
+        <div class="t-text"><span class="eyebrow">Noms</span><h3>Des titres propres</h3><p>Les tags parasites partent tout seuls, artiste et titre sont séparés.</p></div>
         <div class="t-img"><img src="assets/shots/09-clean-names.webp" alt="Nettoyeur de noms" loading="lazy"></div>
       </a>
-      <a class="tile reveal" href="materiel.html#rekordbox">
-        <div class="t-text"><span class="eyebrow">Rekordbox</span><h3>Passe à Rekordbox</h3><p>Ta collection, cues et playlists comprises, en un clic. Rekordbox fait ensuite la clé du club.</p></div>
-        <div class="t-img"><img src="assets/shots/26-write-other-software.webp" alt="Envoi de la collection vers Rekordbox" loading="lazy"></div>
+      <a class="tile reveal d1" href="materiel.html#rekordbox">
+        <div class="t-text"><span class="eyebrow">Rekordbox</span><h3>Dans les deux sens</h3><p>Importe ta collection Rekordbox, et écris directement dans sa base chiffrée : cues et playlists comprises.</p></div>
+        <div class="t-img"><img src="assets/shots/26-write-other-software.webp" alt="Envoi vers Rekordbox" loading="lazy"></div>
       </a>
-      <a class="tile reveal d1" href="fonctionnalites.html#tags">
-        <div class="t-text"><span class="eyebrow">Tags</span><h3>Une collection propre</h3><p>Genres, titres et artistes depuis Deezer et Spotify, en masse.</p></div>
-        <div class="t-img"><img src="assets/shots/11-autotag-review.webp" alt="Auto-tag" loading="lazy"></div>
+      <a class="tile reveal" href="wiki-planner.html">
+        <div class="t-text"><span class="eyebrow">Graphe</span><h3>Ton set en carte</h3><p>Le PLANNER place tes morceaux par énergie, tonalité et BPM, et t'aide à enchaîner.</p></div>
+        <div class="t-img"><img src="assets/shots/30-planner.webp" alt="PLANNER" loading="lazy"></div>
       </a>
+      <a class="tile reveal d1" href="wiki-bibliotheque.html">
+        <div class="t-text"><span class="eyebrow">Collection</span><h3>Une seule, simple</h3><p>Tous tes sons au même endroit, sans dossiers à synchroniser ni bibliothèque en double.</p></div>
+        <div class="t-img"><img src="assets/shots/06-library.webp" alt="Bibliothèque" loading="lazy"></div>
+      </a>
+    </div>
+    <div class="allgrid" style="margin-top:28px">
+      <div class="card reveal"><h3><i>🎤</i>Paroles en direct</h3><p>Les paroles défilent avec le morceau qui joue.</p></div>
+      <div class="card reveal d1"><h3><i>✦</i>Automix IA ou ton agent</h3><p>Un set préparé par l'IA, ou piloté par ton propre agent (MCP).</p></div>
+      <div class="card reveal d2"><h3><i>🛡️</i>Fiable</h3><p>Ta collection est écrite sur le disque avant chaque fermeture, et chaque écriture dans Rekordbox ou sur une clé garde une sauvegarde pour revenir en arrière.</p></div>
+      <div class="card reveal"><h3><i>🎛️</i>La plupart des contrôleurs</h3><p>Branche-le : il est reconnu tout seul.</p></div>
+      <div class="card reveal d1"><h3><i>🥁</i>Pads <small>(expérimental)</small></h3><p>Tes kits de pads, joués depuis le contrôleur.</p></div>
+      <div class="card reveal d2"><h3><i>💡</i>Visuels Relighted <small>(expérimental)</small></h3><p>Des visuels qui suivent ton mix, sur un écran ou un projecteur.</p></div>
     </div>
     <p class="center reveal" style="margin-top:34px"><a class="link-more" href="fonctionnalites.html">Toutes les fonctionnalités</a></p>
   </div>
@@ -110,7 +124,7 @@
     <a class="btn btn-primary magnetic" data-download href="telecharger.html">Télécharger Reboxed</a>
   </div>
 </section>
-<script src="assets/site.js?v=97"></script>
-<script src="assets/stems-player.js?v=97"></script>
+<script src="assets/site.js?v=98"></script>
+<script src="assets/stems-player.js?v=98"></script>
 </body>
 </html>
