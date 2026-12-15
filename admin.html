@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Reboxed · Admin</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/admin.css?v=100">
+</head>
+<body>
+<main class="login" id="login">
+  <div class="card">
+    <div class="kicker">Reboxed</div>
+    <h1>Connexion admin</h1>
+    <form id="fPass" hidden>
+      <label>Mot de passe<input type="password" id="pass" autocomplete="current-password" required></label>
+      <div class="row2"><button class="primary" type="submit">Se connecter</button><span style="flex:1"></span><button type="button" class="link" id="newToken">Changer de jeton</button></div>
+    </form>
+    <form id="fSetup" hidden>
+      <p>Première connexion sur cet appareil : colle ton jeton GitHub et choisis un mot de passe. Le jeton reste sur cet appareil, chiffré par ce mot de passe ; ensuite, le mot de passe suffit.</p>
+      <label>Jeton GitHub<input type="password" id="tok" autocomplete="off" spellcheck="false" required></label>
+      <label>Mot de passe (10 caractères ou plus)<input type="password" id="p1" autocomplete="new-password" minlength="10" required></label>
+      <label>Encore une fois<input type="password" id="p2" autocomplete="new-password" minlength="10" required></label>
+      <div class="row2"><button class="primary" type="submit">Se connecter</button><span style="flex:1"></span><button type="button" class="link" id="backToPass" hidden>J'ai déjà un mot de passe ici</button></div>
+      <details>
+        <summary>Créer le jeton GitHub (une fois)</summary>
+        <ol>
+          <li>Ouvre <a href="https://github.com/settings/personal-access-tokens/new?name=Gantt%20Reboxed&amp;description=Page%20admin%20du%20site%20Reboxed&amp;expires_in=365&amp;contents=write" target="_blank" rel="noopener noreferrer">la création d'un jeton « fine-grained »</a>.</li>
+          <li>Nom : Gantt Reboxed · Expiration : 1 an.</li>
+          <li>Repository access : <b>Only select repositories</b> → <b>Vlocky1/reboxed-roadmap</b> (rien d'autre).</li>
+          <li>Permissions → Repository permissions → <b>Contents : Read and write</b>.</li>
+          <li>Generate token, puis colle-le ci-dessus.</li>
+        </ol>
+      </details>
+    </form>
+    <p class="err" id="err" role="alert"></p>
+    <p class="note">Les données du Gantt sont dans un dépôt GitHub privé : cette page ne les contient pas. Sans jeton valable, rien n'est lisible.</p>
+    <a class="back" href="index.html">← Retour au site</a>
+  </div>
+</main>
+
+<div id="app" hidden>
+<header>
+  <div class="kicker" id="kicker">Suivi de production</div>
+  <h1 id="title">Reboxed</h1>
+  <div class="sub" id="subtitle"></div>
+  <div class="stats" id="stats"></div>
+  <div class="account"><a href="index.html">Site</a><button id="logout" title="Se déconnecter (le jeton reste chiffré sur cet appareil)">Se déconnecter</button><button id="forget" class="danger" title="Effacer le jeton chiffré de cet appareil">Oublier cet appareil</button></div>
+</header>
+<div id="banner"></div>
+<div class="toolbar">
+  <div class="chips" id="chips"></div>
+  <button class="chip" id="keyOnly" title="Seulement les points forts (★)">★ Points forts</button>
+  <input id="search" type="search" placeholder="Chercher…">
+  <span class="grow"></span>
+  <span class="savestate" id="savestate"></span>
+  <span class="dirty" id="dirty"></span>
+  <button id="zoomOut" title="Dézoomer">−</button>
+  <button id="zoomIn" title="Zoomer">+</button>
+  <button id="fit">Tout voir</button>
+  <button id="goToday">Aujourd'hui</button>
+  <button id="addItem" class="primary">+ Ajouter</button>
+  <button id="addLane">+ Équipe</button>
+  <button id="save" class="primary" title="Ctrl+S">Enregistrer</button>
+  <button id="exportJson" title="Télécharger une copie des données">JSON</button>
+</div>
+<p class="help">Clic sur une barre : la modifier · glisser la barre : la déplacer · glisser ses poignées (au survol, à chaque bout) : changer sa durée · double-clic sur une zone vide : ajouter à cette date · clic sur une équipe : la renommer. Chaque modification est enregistrée toute seule sur GitHub (dépôt privé).</p>
+<div class="chart">
+  <div class="lanes" id="lanes"></div>
+  <div class="timeline" id="timeline"><div class="inner" id="inner"></div></div>
+</div>
+<div class="below">
+  <div class="box"><h2>Reste à faire</h2><table id="todo"></table></div>
+  <div class="box"><h2>Dernières livraisons</h2><table id="recent"></table></div>
+</div>
+<div class="tip" id="tip"></div>
+<aside class="drawer" id="drawer"><h3 id="dTitle">Élément</h3><form id="form"></form><div class="btns" id="dBtns"></div></aside>
+</div>
+<script src="assets/admin.js?v=100"></script>
+</body></html>
