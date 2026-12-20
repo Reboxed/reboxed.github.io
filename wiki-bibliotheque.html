@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=106">
+<link rel="stylesheet" href="assets/site.css?v=107">
 </head>
 <body>
 <header class="hero small">
@@ -66,13 +66,21 @@
           <li>La colonne <b>Preview</b> montre les cues (traits) et les boucles (bandes) dans leurs couleurs, comme l’aperçu du deck.</li>
           <li>Clic droit sur un morceau : charger, ajouter à une playlist, morceaux proches, suggestions, analyser, cues depuis les phrases, stems, note, couleur, <i>Track information…</i>, auto-tag, nettoyer, afficher dans l’Explorateur, retirer de la collection.</li>
         </ul>
-        <h2>Le menu ⋯ (outils)</h2>
+        <h2>Les boutons au-dessus des playlists</h2>
         <ul>
-          <li><b>Download tracks…</b> : <a href="wiki-telechargement.html">Téléchargement</a>.</li>
-          <li><b>Other DJ software</b> : import / export XML, écriture dans une autre bibliothèque, jouer en club (<a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>, <a href="wiki-cle-usb.html">Jouer en club</a>).</li>
-          <li><b>Tags and names</b> : auto-tag, nettoyage des noms, annuler (<a href="wiki-tags.html">Tags et noms</a>).</li>
-          <li><b>Collection tools</b> : doublons, analyser ce qui ne l’est pas, fichiers manquants, déplacer la collection sur une clé, envoyer vers / importer depuis un autre Reboxed.</li>
+          <li><b>Dossier</b> et <b>Fichier</b> : ajouter de la musique à la collection.</li>
+          <li><b>Import/Export</b> (deux flèches) : Rekordbox, Reboxed (fichier .rbxd), XML, CDJ Export expérimental (<a href="wiki-rekordbox.html">Reboxed et Rekordbox</a>, <a href="wiki-cle-usb.html">Jouer en club</a>).</li>
+          <li><b>Collection</b> (réglettes) : <b>Covers</b> (jaquettes manquantes), <b>Cleaner</b> (noms propres), <b>Trouver les fichiers manquants</b> (grisé quand tout est là), <b>Doublons</b>.</li>
+          <li>Reste sur une ligne avec la souris : une phrase explique à quoi elle sert.</li>
+          <li><b>Analyser</b>, à gauche de l’état en haut de la liste, analyse les morceaux qui ne le sont pas encore.</li>
         </ul>
+        <h2 id="rbxd">Passer ta collection sur un autre ordinateur</h2>
+        <ol>
+          <li><b>Import/Export ▸ Reboxed export</b> : choisis toute la collection ou des playlists, puis enregistre le fichier <b>.rbxd</b>, de préférence sur la clé USB où est ta musique.</li>
+          <li>Reboxed montre ce qui est déjà sur la clé. Rien n’y est copié deux fois ; le reste peut être copié à côté du fichier.</li>
+          <li>Sur l’autre ordinateur : <b>Import/Export ▸ Reboxed import</b> (ou glisse le fichier sur la fenêtre). Reboxed affiche où il a trouvé la musique et les stems ; s’il en manque, montre-lui le dossier.</li>
+        </ol>
+        <p>Le fichier contient les titres, tags, notes, cues, grilles, points 1.1, phrases, formes d’onde, jaquettes, playlists et historiques : <b>rien n’est réanalysé</b>. Les deux ordinateurs doivent avoir Reboxed 1.56 ou plus récent.</p>
         <h2>Doublons</h2>
         <p>Chaque morceau téléchargé est comparé au son de ta collection. Un même enregistrement (ou un autre edit) va dans la playlist <b>Suspected duplicates</b> : clic droit ▸ <i>Find duplicates…</i> pour écouter, garder une version et fusionner, ou dire <i>Not duplicates</i>. La comparaison se fait champ par champ.</p>
         <h2>Analyse</h2>
@@ -82,6 +90,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=106"></script>
+<script src="assets/site.js?v=107"></script>
 </body>
 </html>

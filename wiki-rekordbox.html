@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=106">
+<link rel="stylesheet" href="assets/site.css?v=107">
 </head>
 <body>
 <header class="hero small">
@@ -97,21 +97,23 @@
         <table>
           <thead><tr><th>Tu veux…</th><th>Dans Reboxed</th><th>Ce qui passe</th></tr></thead>
           <tbody>
-            <tr><td>Récupérer ta collection Rekordbox</td><td>⋯ ▸ <i>Import a DJ library (XML)…</i></td><td>Morceaux et leurs infos, hot cues, memory cues, boucles, grilles, playlists, dossiers</td></tr>
-            <tr><td>Envoyer ton travail Reboxed vers Rekordbox (sûr)</td><td>⋯ ▸ <i>Export collection as XML…</i></td><td>Morceaux, infos, cues, grilles, playlists</td></tr>
-            <tr><td>Écrire directement dans la bibliothèque Rekordbox (expérimental)</td><td>⋯ ▸ <i>Write into my other DJ software (beta)…</i></td><td>Morceaux, cues, grilles, playlists, analyse (formes d’onde en couleur)</td></tr>
-            <tr><td>Jouer en club sur des lecteurs ou une platine autonome</td><td>⋯ ▸ <i>Play in a club (USB drive)…</i>, puis export de la clé depuis Rekordbox</td><td>Voir <a href="wiki-cle-usb.html">Jouer en club</a></td></tr>
+            <tr><td>Récupérer ta collection Rekordbox</td><td>Import/Export ▸ <i>Rekordbox import</i> (lecture directe), ou <i>XML import</i></td><td>Morceaux et leurs infos, hot cues, memory cues, boucles, grilles, playlists, dossiers</td></tr>
+            <tr><td>Envoyer ton travail Reboxed vers Rekordbox (sûr)</td><td>Import/Export ▸ <i>XML export</i></td><td>Morceaux, infos, cues, grilles, playlists</td></tr>
+            <tr><td>Écrire directement dans la bibliothèque Rekordbox (expérimental)</td><td>Import/Export ▸ <i>Rekordbox export</i></td><td>Morceaux, cues, grilles, playlists, analyse (formes d’onde en couleur)</td></tr>
+            <tr><td>Jouer en club sur des lecteurs ou une platine autonome</td><td>Import/Export ▸ <i>Rekordbox export</i>, puis export de la clé depuis Rekordbox</td><td>Voir <a href="wiki-cle-usb.html">Jouer en club</a></td></tr>
           </tbody>
         </table>
 
+        <h2>De Rekordbox vers Reboxed, sans fichier</h2>
+        <p>Bouton <b>Import/Export</b> (les deux flèches, au-dessus des playlists) ▸ <b>Rekordbox import</b> : Reboxed lit la bibliothèque de Rekordbox installée sur cet ordinateur (une copie, l’original n’est jamais ouvert), My Tags compris. Tu choisis ensuite quoi importer, comme avec le XML ci-dessous. Les morceaux en streaming, sans fichier, et les playlists intelligentes ne passent pas.</p>
         <h2>De Rekordbox vers Reboxed (import XML)</h2>
         <ol>
           <li>Dans Rekordbox : <b>Fichier ▸ Exporter la collection au format xml</b>. Enregistre le fichier.</li>
-          <li>Dans Reboxed : menu <b>⋯</b> du navigateur ▸ <b>Import a DJ library (XML)…</b>, choisis le fichier (ou glisse-le sur la fenêtre).</li>
+          <li>Dans Reboxed : <b>Import/Export ▸ XML import</b>, choisis le fichier (ou glisse-le sur la fenêtre).</li>
           <li>Reboxed affiche ce que contient le fichier (morceaux, playlists, cues, grilles…). Choisis :
             <ul>
               <li><b>Morceaux</b> : toute la collection, ou seulement ceux des playlists cochées ;</li>
-              <li><b>Morceaux déjà dans Reboxed</b> : le XML gagne, ou garder tes modifications (remplir seulement les champs vides) ;</li>
+              <li><b>Morceaux déjà dans Reboxed</b> : l’import gagne, ou garder tes modifications (remplir seulement les champs vides) ;</li>
               <li><b>Cues</b> : prendre celles importées, fusionner, ou garder les tiennes ;</li>
               <li><b>Grilles</b> : les importer (Reboxed les garde quand il analyse) ;</li>
               <li><b>Playlists</b> : dans un dossier « Imported » (un nouvel import le met à jour, sans doublons).</li>
@@ -124,7 +126,7 @@
         <h2>De Reboxed vers Rekordbox</h2>
         <h3>Par fichier XML (recommandé)</h3>
         <ol>
-          <li>Dans Reboxed : ⋯ ▸ <b>Export collection as XML…</b>.</li>
+          <li>Dans Reboxed : <b>Import/Export ▸ XML export</b>.</li>
           <li>Dans Rekordbox : <b>Préférences ▸ Avancé ▸ Base de données ▸ rekordbox xml</b>, choisis le fichier comme <i>bibliothèque importée</i>.</li>
           <li>Dans le navigateur de Rekordbox, affiche l’arborescence <b>rekordbox xml</b> : clic droit sur une playlist ▸ <i>Importer la playlist</i>, ou glisse des morceaux dans ta collection.</li>
         </ol>
@@ -133,14 +135,14 @@
         <p>Reboxed peut ajouter tes morceaux et playlists <b>directement</b> dans la bibliothèque de Rekordbox, déjà analysés (pas de nouvelle analyse là-bas, formes d’onde en couleur).</p>
         <ol>
           <li><b>Ferme Rekordbox</b> : Reboxed refuse d’écrire tant qu’il tourne.</li>
-          <li>⋯ ▸ <b>Write into my other DJ software (beta)…</b> (ou ⋯ ▸ <i>Play in a club (USB drive)…</i>) Un avertissement s’affiche à chaque fois : coche « I understand the risk ».</li>
+          <li><b>Import/Export ▸ Rekordbox export</b>. Un avertissement s’affiche à chaque fois : coche « I understand the risk ».</li>
           <li>Choisis des playlists ou toute la collection. Tout arrive dans un dossier <b>Reboxed</b>.</li>
           <li>Avant d’écrire, Reboxed <b>garde une copie</b> de la bibliothèque. Si quelque chose échoue, elle est remise toute seule. Les copies sont listées dans la même fenêtre : <b>Restore</b> pour revenir en arrière, ✕ pour en supprimer une.</li>
         </ol>
         <p>Les morceaux déjà présents chez Rekordbox ne sont pas modifiés (ils reçoivent seulement des cues s’ils n’en ont pas). Cette fonction dépend du format interne de Rekordbox : une mise à jour de sa part peut la casser. Garde l’export XML comme solution sûre.</p>
 
-        <h2>La clé USB du club, toujours par Rekordbox</h2>
-        <p>Pour les lecteurs de club et les platines autonomes, la clé USB se prépare <b>dans Rekordbox</b> : passe-lui ta collection (écriture directe ou XML), puis exporte la clé depuis Rekordbox comme d’habitude. Reboxed ne l’écrit pas lui-même. Détails dans <a href="wiki-cle-usb.html">Jouer en club</a>.</p>
+        <h2>La clé USB du club, plutôt par Rekordbox</h2>
+        <p>Pour les lecteurs de club et les platines autonomes, la clé USB se prépare <b>dans Rekordbox</b> : passe-lui ta collection (écriture directe ou XML), puis exporte la clé depuis Rekordbox comme d’habitude. Reboxed sait aussi l’écrire lui-même (<b>CDJ Export</b>), mais c’est expérimental. Détails dans <a href="wiki-cle-usb.html">Jouer en club</a>.</p>
 
         <h2>Ce que Reboxed ne fait pas</h2>
         <ul>
@@ -153,6 +155,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=106"></script>
+<script src="assets/site.js?v=107"></script>
 </body>
 </html>
