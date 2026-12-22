@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=109">
+<link rel="stylesheet" href="assets/site.css?v=110">
 </head>
 <body>
 <header class="hero small">
@@ -44,6 +44,7 @@
       <a href="wiki-tags.html">Tags et noms</a>
       <a href="wiki-automix.html" class="on">Suggestion et Automix</a>
       <a href="wiki-planner.html">PLANNER</a>
+      <a href="wiki-remashed.html">Remashed</a>
       <a href="wiki-paroles.html">Paroles</a>
       <h4>Matériel</h4>
       <a href="wiki-controleurs.html">Contrôleurs</a>
@@ -61,7 +62,7 @@
         <h2>Automix</h2>
         <ul>
           <li><b>AUTOMIX ▸ Start Automix with the current list</b> : joue la liste affichée à partir du morceau sélectionné, sur les decks 1 et 2.</li>
-          <li>Le morceau suivant est préchargé, calé sur le tempo, et entre <b>phrase sur phrase</b> : il démarre sur sa mesure en même temps qu’une phrase du morceau qui sort, et le mix dure la longueur choisie (<i>Crossfade length</i>).</li>
+          <li>Le morceau suivant est préchargé et calé sur le tempo. L’Automix suit les <b>blocs de 32 temps</b> : il sort où une partie se termine, entre sur un drop, et échange les basses sur le temps.</li>
           <li>Il utilise tes MIX IN / MIX OUT quand ils existent. <i>Repeat</i> et <i>Shuffle</i> dans le même menu.</li>
         </ul>
         <h2>Automix IA (Gemini)</h2>
@@ -85,6 +86,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=109"></script>
+<script src="assets/site.js?v=110"></script>
 </body>
 </html>
