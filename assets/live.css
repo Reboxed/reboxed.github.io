@@ -1,0 +1,25 @@
+:root{--bg:#08080b;--panel:#141419;--line:rgba(255,255,255,.12);--text:#eef0f5;--muted:#9aa1b2;--accent:#1473eb;--accent2:#3d8dff}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column}
+header,main,footer{width:100%;max-width:620px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header a{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:700}
+#who{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+main{flex:1}
+footer{color:var(--muted);font-size:13px}footer a{color:inherit}
+h1{font-size:26px;line-height:1.2;margin:8px 0}h2{font-size:15px;margin:22px 0 8px;color:var(--muted)}
+p{color:var(--muted);margin:6px 0 14px}
+.none{text-align:center;padding:12vh 0 5vh}
+form{display:grid;gap:12px}label{display:grid;gap:5px;font-size:14px;color:var(--muted)}
+input{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-size:17px}
+.up{text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+.go{padding:14px;border-radius:12px;background:var(--accent);color:#fff;font-weight:700}
+.row{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row img,.row .nopic{flex:none;width:52px;height:52px;border-radius:8px;object-fit:cover;background:var(--panel)}
+.row div{flex:1;min-width:0}.row b,.row small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.row small{color:var(--muted)}
+.act{flex:none;min-width:48px;min-height:44px;padding:0 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);font-weight:600}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff}.act:disabled{opacity:.55;cursor:default}
+.played{opacity:.5}
+#say{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);max-width:92vw;padding:12px 18px;border-radius:12px;background:#22222b;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.5)}
