@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=114">
+<link rel="stylesheet" href="assets/site.css?v=115">
 </head>
 <body>
 <header class="hero small">
@@ -84,6 +84,12 @@
         <p>Le fichier contient les titres, tags, notes, cues, grilles, points 1.1, phrases, formes d’onde, jaquettes, playlists et historiques : <b>rien n’est réanalysé</b>. Les deux ordinateurs doivent avoir Reboxed 1.56 ou plus récent.</p>
         <h2>Doublons</h2>
         <p>Chaque morceau téléchargé est comparé au son de ta collection. Un même enregistrement (ou un autre edit) va dans la playlist <b>Suspected duplicates</b> : clic droit ▸ <i>Find duplicates…</i> pour écouter, garder une version et fusionner, ou dire <i>Not duplicates</i>. La comparaison se fait champ par champ.</p>
+        <h2 id="inutilises">Fichiers inutilisés et suppression</h2>
+        <ul>
+          <li><b>Préférences ▸ Bibliothèque ▸ Chercher les fichiers inutilisés</b> : les fichiers audio de tes dossiers de musique qui ne sont pas dans la collection. Écoute-les, puis importe-les ou supprime-les. Les stems et les sons du sampler ne sont pas listés.</li>
+          <li>Clic droit sur un morceau ▸ <b>Supprimer le morceau et son fichier</b> : il quitte la collection, et son fichier et ses stems sont supprimés. Une clé USB n’a pas de corbeille : Reboxed te demande alors une deuxième confirmation, car c’est définitif.</li>
+          <li><b>Pas de stems pour ce morceau</b> (clic droit ou informations du morceau) : Reboxed ne fait plus jamais ses stems.</li>
+        </ul>
         <h2>Analyse</h2>
         <p>Chaque morceau ajouté est analysé : BPM, grille (normale ou dynamique, <b>Préférences ▸ General</b>), tonalité (8A ou Am), phrases, forme d’onde, empreinte sonore. Tes grilles verrouillées et tes phrases corrigées à la main ne bougent jamais.</p>
         <p>Le moteur d’analyse est nouveau depuis la 1.59 (BPM, mesure 1.1, phrases). Pour l’appliquer à tes morceaux : <b>Collection ▸ Analyze again</b>. Tes cues ne bougent pas. Avec la plage de BPM sur <b>Automatic</b>, le tempo est trouvé comme on l’entend : 90 pour du rap, 200 pour de l’uptempo.</p>
@@ -92,6 +98,6 @@
     </div>
   </div>
 </section>
-<script src="assets/site.js?v=114"></script>
+<script src="assets/site.js?v=115"></script>
 </body>
 </html>
