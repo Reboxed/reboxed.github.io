@@ -1,5 +1,5 @@
 // Shared by every page: navigation, footer, scroll effects, reveal, tilt, lightbox, hero waves.
-const VERSION = '1.57.0';
+const VERSION = '1.60.1';
 const DOWNLOAD = `https://github.com/Reboxed/downloads/releases/download/v${VERSION}/Reboxed-Setup-${VERSION}.exe`;
 const PAGES = [['index.html', 'Accueil'], ['fonctionnalites.html', 'Fonctionnalités'], ['stems.html', 'Stems'], ['materiel.html', 'Matériel'], ['telecharger.html', 'Télécharger'], ['tarifs.html', 'Tarifs'], ['wiki.html', 'Wiki'], ['faq.html', 'FAQ']];
 window.REBOXED = { VERSION, DOWNLOAD };
@@ -134,7 +134,7 @@ window.REBOXED = { VERSION, DOWNLOAD };
   // ---- marquee ----
   const mq = $('#marquee');
   if (mq) {
-    const words = ['Léger · 127 Mo', 'Fluide', 'Stems sur ton PC', 'Paroles en direct', 'Téléchargement intégré', 'Noms propres', 'Une seule collection', 'Rekordbox dans les deux sens', 'PLANNER', 'Automix IA', 'MCP', 'Fiable', 'Tes contrôleurs', 'Sans abonnement'];
+    const words = ['Léger · 138 Mo', 'Fluide', 'Stems sur ton PC', 'Paroles en direct', 'Téléchargement intégré', 'Noms propres', 'Une seule collection', 'Rekordbox dans les deux sens', 'PLANNER', 'Automix IA', 'MCP', 'Fiable', 'Tes contrôleurs', 'Sans abonnement'];
     mq.innerHTML = [...words, ...words].map((w) => `<span>${w}</span>`).join('');
   }
 
